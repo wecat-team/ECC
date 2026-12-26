@@ -19,14 +19,16 @@ skill ngoài profile `developer` và `docs/` vẫn là tiếng Anh.
 ## Cài đặt trên mọi thiết bị (Claude Code + Codex)
 
 Mỗi máy chỉ cần chạy **một lệnh**. Máy nào chạy cùng lệnh cũng có cùng nguồn (`wecat-team/ECC`,
-nhánh `vi`), cùng cấu hình hook và cùng quy tắc trả lời tiếng Việt, cho cả Claude Code (CLI, app
+cùng nhánh), cùng cấu hình hook và cùng quy tắc trả lời tiếng Việt, cho cả Claude Code (CLI, app
 desktop, extension IDE — đều dùng chung `~/.claude`) lẫn Codex (CLI và app — dùng chung `~/.codex`).
 
 **Linux / macOS:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wecat-team/ECC/vi/scripts/wecat-install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/wecat-team/ECC/vi-lean/scripts/wecat-install.sh | bash
 ```
+
+Máy mới sẽ cài nhánh `vi-lean`. Máy đã cài fork này thì giữ nguyên nhánh đang dùng; muốn đổi thì đặt `ECC_REF`.
 
 Script sẽ:
 
@@ -35,9 +37,12 @@ Script sẽ:
 3. Cài plugin `ecc@ecc` từ fork cho Claude Code (scope `user`) và Codex.
 4. Ghi vào `~/.claude/settings.json`: nguồn marketplace là fork (để Claude không tự kéo lại bản gốc),
    bật plugin, và cấu hình hook (`hooks_enabled=true`, `hook_profile=standard`).
-5. Ghi quy tắc "luôn trả lời bằng tiếng Việt" vào `~/.claude/CLAUDE.md` và `~/.codex/AGENTS.md`,
+5. Cài thư viện npm mà hook của ECC cần vào thư mục plugin, theo `package-lock.json` (Claude Code không tự
+   cài). Máy không có `npm` thì script in lệnh để chạy tay.
+6. Ghi quy tắc "luôn trả lời bằng tiếng Việt" vào `~/.claude/CLAUDE.md` và `~/.codex/AGENTS.md`,
    trong khối `<!-- wecat-ecc:vi-rule:begin -->` … `<!-- wecat-ecc:vi-rule:end -->`. Nội dung khác
-   của hai file này được giữ nguyên; chạy lại chỉ thay khối đó, không chèn trùng.
+   của hai file này được giữ nguyên. Khối đã có thì script không sửa; muốn lấy bản mới thì xoá khối đó rồi
+   chạy lại.
 
 Chạy lại bao nhiêu lần cũng được. Tùy chọn:
 
@@ -48,7 +53,7 @@ Chạy lại bao nhiêu lần cũng được. Tùy chọn:
 | `--no-vi-rule` | Không ghi quy tắc tiếng Việt |
 | `ECC_HOOK_PROFILE=minimal` | Hook nhẹ hơn (`minimal` / `standard` / `strict`) — đặt giống nhau trên mọi máy |
 | `ECC_HOOKS=false` | Tắt toàn bộ hook của ECC trong Claude Code |
-| `ECC_REF=main` | Cài từ nhánh khác |
+| `ECC_REF=vi` | Đổi sang nhánh khác (`vi`, `vi-lean`...); lần sau script giữ nhánh đó |
 
 Truyền tùy chọn khi chạy qua `curl`: `curl -fsSL …/wecat-install.sh | ECC_HOOK_PROFILE=minimal bash -s -- --update`.
 
@@ -80,15 +85,15 @@ theo cách đó, gỡ trước bằng `node scripts/uninstall.js --target claude
 
 ## Cập nhật trên các máy
 
-Sau khi có commit mới trên nhánh `vi`, chạy trên từng máy:
+Sau khi có commit mới trên nhánh máy đang dùng, chạy trên từng máy:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wecat-team/ECC/vi/scripts/wecat-install.sh | bash -s -- --update
+curl -fsSL https://raw.githubusercontent.com/wecat-team/ECC/vi-lean/scripts/wecat-install.sh | bash -s -- --update
 ```
 
 Fork giữ nguyên số phiên bản của upstream (`2.2.3`), nên `claude plugin update` sẽ báo "already at the
 latest version" dù nội dung đã đổi. `--update` vì vậy làm mới marketplace rồi gỡ và cài lại plugin,
-sau đó ghi lại cấu hình hook và quy tắc tiếng Việt. Trên Codex, hook đã đổi phải được trust lại trong `/hooks`.
+sau đó cài lại thư viện cho hook và ghi lại cấu hình hook. Nhánh và quy tắc tiếng Việt đang có được giữ nguyên. Trên Codex, hook đã đổi phải được trust lại trong `/hooks`.
 
 ## Cập nhật từ upstream
 
@@ -130,12 +135,20 @@ Cuối cùng chạy lệnh `--update` ở phần "Cập nhật trên các máy" 
 
 ## Nhánh `vi-lean`: ít skill hơn trong danh sách của Claude Code
 
-Bản này giữ nguyên nội dung của `vi`, chỉ đổi thứ Claude Code nhìn thấy:
+Bản này giữ nguyên nội dung của `vi`, chỉ đổi script cài và thứ Claude Code nhìn thấy:
 
 - Claude chỉ thấy và tự dùng các skill, lệnh trong `keepSkills` và `keepCommands` của `config/wecat-lean.json`.
   Mục còn lại có `disable-model-invocation: true`: vẫn gõ `/ecc:<tên>` được, nhưng Claude không tự gọi.
 - Skill `ecc-guide` đề xuất mục đang ẩn hợp với việc đang làm, dựa trên `skills/ecc-guide/references/muc-luc.md`.
 - 71 agent vẫn gọi được. Agent ít dùng có mô tả ngắn, và không còn câu ép "PHẢI dùng".
+
+Chuyển một máy sang nhánh này (cho cả Claude Code và Codex; thêm `--claude-only` nếu chỉ đổi Claude Code):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/wecat-team/ECC/vi-lean/scripts/wecat-install.sh | ECC_REF=vi-lean bash
+```
+
+Quay lại `vi`: cũng lệnh đó, thay `ECC_REF=vi-lean` bằng `ECC_REF=vi`.
 
 Muốn giữ thêm hoặc ẩn bớt thì sửa `config/wecat-lean.json`, rồi chạy:
 
