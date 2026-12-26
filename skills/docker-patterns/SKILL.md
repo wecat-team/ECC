@@ -1,6 +1,7 @@
 ---
 name: docker-patterns
 description: Các pattern Docker và Docker Compose cho phát triển local, harness cài đặt CLI được gia cố (hardened), bảo mật container, networking, volume và điều phối nhiều service. Dùng khi tạo hoặc review Dockerfile và service Compose, test installer trên nhiều bản phân phối Linux, hoặc lập kế hoạch xác thực chính xác trên macOS và Windows native.
+disable-model-invocation: true
 ---
 
 # Docker Patterns

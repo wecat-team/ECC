@@ -1,6 +1,6 @@
 ---
 name: spec-miner
-description: Trích xuất behavioral spec từ codebase hiện có cho OpenSpec. Tạo các khối Requirement và Invariant phẳng với metadata có cấu trúc (entities, enforced, id, test anchor). Xuất ra openspec/specs/<capability>/spec.md. Hoàn toàn tự khởi động (self-bootstrapping) — không phụ thuộc codebase-onboarding. Dùng khi đưa một dự án brownfield vào phát triển theo spec-driven.
+description: Trích xuất behavioral spec từ codebase cho OpenSpec. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 model: opus
 tools: Read, Grep, Glob, Bash, Write
 ---

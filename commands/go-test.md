@@ -1,5 +1,6 @@
 ---
 description: Áp dụng quy trình TDD cho Go. Viết table-driven test trước, rồi mới triển khai. Xác minh coverage 80%+ bằng go test -cover.
+disable-model-invocation: true
 ---
 
 # Lệnh Go TDD

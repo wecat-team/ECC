@@ -2,6 +2,7 @@
 name: prune
 description: Xóa các instinct pending cũ hơn 30 ngày chưa từng được promote. Lớp bọc CLI mỏng cho lệnh prune của instinct-cli.py trong continuous-learning-v2; dùng để dọn các instinct pending cũ chưa từng được review hoặc promote.
 command: true
+disable-model-invocation: true
 ---
 
 # Dọn dẹp Pending Instinct

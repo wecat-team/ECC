@@ -3,6 +3,7 @@ name: cpp-testing
 description: Chỉ dùng khi viết/cập nhật/sửa test C++, cấu hình GoogleTest/CTest, chẩn đoán test lỗi hoặc flaky, hoặc thêm coverage/sanitizer.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # C++ Testing (Agent Skill)

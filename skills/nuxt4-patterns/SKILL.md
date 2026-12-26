@@ -3,6 +3,7 @@ name: nuxt4-patterns
 description: Các pattern app Nuxt 4 về an toàn hydration, hiệu năng, route rule, lazy loading và lấy dữ liệu an toàn với SSR bằng useFetch và useAsyncData. Dùng khi xây dựng hoặc review một app Nuxt 4, hoặc debug hydration mismatch và việc lấy dữ liệu an toàn với SSR.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Nuxt 4 Patterns

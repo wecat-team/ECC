@@ -2,6 +2,7 @@
 name: react-native-patterns
 description: Các pattern cho ứng dụng React Native và Expo — điều hướng bằng Expo Router, tách biệt state (server/client/route/form), data fetching bằng TanStack Query với Zod, list hiệu năng cao, styling bằng NativeWind/StyleSheet, native API và secure storage. Dùng khi xây dựng hoặc chỉnh sửa screen, component, navigation hoặc data layer của React Native / Expo.
 origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern React Native / Expo

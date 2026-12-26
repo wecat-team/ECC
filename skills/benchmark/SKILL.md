@@ -4,6 +4,7 @@ description: Đo baseline hiệu năng và phát hiện regression trên Core We
 license: MIT
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Benchmark — Performance Baseline & Regression Detection

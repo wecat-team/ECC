@@ -1,6 +1,6 @@
 ---
 name: healthcare-reviewer
-description: Review code ứng dụng y tế về an toàn lâm sàng, độ chính xác CDSS, tuân thủ PHI và tính toàn vẹn dữ liệu y khoa. Chuyên cho EMR/EHR, hỗ trợ ra quyết định lâm sàng (clinical decision support) và hệ thống thông tin y tế.
+description: Review an toàn lâm sàng và PHI cho code y tế. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob
 model: opus
 ---

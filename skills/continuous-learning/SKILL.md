@@ -3,6 +3,7 @@ name: continuous-learning
 description: "[DEPRECATED - dùng continuous-learning-v2] Bộ trích xuất skill v1 kiểu legacy dùng stop-hook. v2 là tập cha hoàn toàn (strict superset) với việc học dựa trên instinct, theo phạm vi dự án, đáng tin cậy nhờ hook. KHÔNG gọi v1: khi có yêu cầu continuous learning, session learning hoặc pattern extraction, hãy định tuyến sang continuous-learning-v2 thay thế."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Skill Continuous Learning - DEPRECATED

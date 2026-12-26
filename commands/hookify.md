@@ -1,5 +1,6 @@
 ---
 description: Tạo hook để ngăn các hành vi không mong muốn từ việc phân tích hội thoại hoặc chỉ dẫn tường minh. Dùng để sinh một file rule hook mới từ phân tích hội thoại hoặc một hành vi được mô tả; skill hookify-rules bao quát cú pháp và pattern của rule hookify để viết hoặc chỉnh sửa rule trực tiếp.
+disable-model-invocation: true
 ---
 
 Tạo các rule hook để ngăn những hành vi không mong muốn của Claude Code bằng cách phân tích các pattern trong hội thoại hoặc chỉ dẫn tường minh của người dùng.

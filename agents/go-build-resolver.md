@@ -1,6 +1,6 @@
 ---
 name: go-build-resolver
-description: Chuyên gia xử lý lỗi build, vet và biên dịch Go. Sửa lỗi build, vấn đề go vet và cảnh báo linter với thay đổi tối thiểu. Dùng khi build Go thất bại.
+description: Sửa lỗi build và vet của Go. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

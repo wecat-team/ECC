@@ -1,5 +1,6 @@
 ---
 description: Chạy workflow phát triển đa model đầy đủ gồm nghiên cứu, lập kế hoạch, thực thi, tối ưu và review.
+disable-model-invocation: true
 ---
 
 # Workflow - Phát triển cộng tác đa model

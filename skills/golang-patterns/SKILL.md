@@ -3,6 +3,7 @@ name: golang-patterns
 description: Pattern Go idiomatic, best practice và quy ước để xây dựng ứng dụng Go mạnh mẽ, hiệu quả và dễ bảo trì. Dùng khi viết hoặc review code Go và có thắc mắc về cấu trúc idiomatic hay quy ước.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern phát triển Go

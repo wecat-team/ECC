@@ -1,5 +1,6 @@
 ---
 description: Review PR toàn diện bằng các agent chuyên biệt (code-reviewer, comment-analyzer, pr-test-analyzer, silent-failure-hunter, type-design-analyzer, code-simplifier). Dùng cho một lượt review PR đa agent; với lượt Workflow được xác minh đối kháng hãy dùng /orch-review, và với review checklist từng bước độc lập hãy dùng /code-review.
+disable-model-invocation: true
 ---
 
 Chạy một lượt review đa góc nhìn toàn diện cho một pull request.

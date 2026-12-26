@@ -3,6 +3,7 @@ name: cisco-ios-patterns
 description: Các pattern review Cisco IOS và IOS-XE cho show command, cấu trúc phân cấp config, wildcard mask, vị trí đặt ACL, vệ sinh interface và xác minh change window an toàn. Dùng khi đọc, viết hoặc review cấu hình Cisco IOS / IOS-XE hoặc lập kế hoạch cho một change window.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Cisco IOS Patterns

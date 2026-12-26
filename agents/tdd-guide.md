@@ -1,6 +1,6 @@
 ---
 name: tdd-guide
-description: Chuyên gia Test-Driven Development (TDD) thực thi phương pháp viết test trước. Dùng CHỦ ĐỘNG khi viết tính năng mới, sửa bug hoặc refactor code. Đảm bảo test coverage từ 80% trở lên.
+description: Chuyên gia Test-Driven Development (TDD) thực thi phương pháp viết test trước. Dùng khi người dùng muốn làm theo test-first cho tính năng mới, sửa bug hoặc refactor. Đảm bảo test coverage từ 80% trở lên.
 tools: Read, Write, Edit, Bash, Grep
 model: sonnet
 ---

@@ -1,6 +1,7 @@
 ---
 name: esign-field-placement
 description: Phương pháp xác định (deterministic) để đặt trường chữ ký, ngày và văn bản trong trình soạn chữ ký điện tử trên web thông qua một phiên browser automation, dùng trang chữ ký cố định, tọa độ số trong panel Location thay vì kéo thả, và mặc định lưu bản nháp. Dùng khi tự động hóa việc chuẩn bị envelope cho các thỏa thuận được sinh ra và cần vị trí trường lặp lại được, quyền sở hữu đúng theo từng người nhận, và một chốt chặn cứng trước khi bất cứ thứ gì được gửi hoặc ký.
+disable-model-invocation: true
 ---
 
 # E-Signature Field Placement

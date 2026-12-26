@@ -4,6 +4,7 @@ description: Các pattern phát triển EMR/EHR cho ứng dụng y tế. An toà
 metadata:
   version: "1.0.0"
   origin: Health1 Super Speciality Hospitals — contributed by Dr. Keyur Patel
+disable-model-invocation: true
 ---
 
 # Healthcare EMR Development Patterns

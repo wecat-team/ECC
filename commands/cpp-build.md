@@ -1,5 +1,6 @@
 ---
 description: Sửa dần dần các lỗi build C++, vấn đề CMake và vấn đề linker. Gọi agent cpp-build-resolver để sửa tối thiểu, chính xác.
+disable-model-invocation: true
 ---
 
 # Build và Fix C++

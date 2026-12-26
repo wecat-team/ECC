@@ -3,6 +3,7 @@ name: django-verification
 description: "Chạy toàn bộ vòng lặp verification cho Django — kiểm tra môi trường, linting mypy/ruff/black, an toàn migration, pytest với mục tiêu coverage, quét bảo mật pip-audit và bandit, review settings và logging, review diff — tạo báo cáo pass/fail theo từng giai đoạn trước khi release hoặc tạo PR. Dùng khi chuẩn bị pull request Django, xác thực migration hoặc coverage, hoặc chạy kiểm tra mức sẵn sàng trước khi deploy."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Vòng lặp Verification cho Django

@@ -1,5 +1,6 @@
 ---
 description: Chạy audit harness của repo một cách xác định (deterministic) và trả về scorecard có ưu tiên. Dùng để có scorecard tổng thể xác định về mức độ sẵn sàng của repo; với audit chuyên về bảo mật hãy dùng command security-scan.
+disable-model-invocation: true
 ---
 
 # Lệnh Harness Audit

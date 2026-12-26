@@ -3,6 +3,7 @@ name: architecture-decision-records
 description: Ghi lại các quyết định kiến trúc thành các file markdown ADR có đánh số trong docs/adr/ với context, các phương án đã cân nhắc, hệ quả, và một README làm mục lục. Dùng khi người dùng nói 'record this decision' hoặc 'ADR this', chọn giữa các framework hoặc database, thảo luận trade-off, hoặc hỏi vì sao codebase có hình hài như hiện tại.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Architecture Decision Record

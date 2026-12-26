@@ -4,6 +4,7 @@ description: Chẩn đoán full-stack cho ứng dụng agent và LLM. Audit 12 t
 metadata:
   origin: oh-my-agent-check
 tools: Read, Write, Edit, Bash, Grep, Glob
+disable-model-invocation: true
 ---
 
 # Agent Architecture Audit

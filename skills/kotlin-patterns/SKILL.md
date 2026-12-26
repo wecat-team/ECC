@@ -3,6 +3,7 @@ name: kotlin-patterns
 description: "Các pattern Kotlin idiomatic, best practice và convention để xây dựng ứng dụng Kotlin vững chắc, hiệu quả và dễ bảo trì với coroutines, null safety và DSL builder. Dùng khi viết hoặc review code Kotlin và còn băn khoăn về cấu trúc idiomatic hoặc null safety."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern phát triển Kotlin

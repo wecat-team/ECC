@@ -1,6 +1,6 @@
 ---
 name: cpp-reviewer
-description: Chuyên gia review code C++ về an toàn bộ nhớ, idiom C++ hiện đại, đồng thời (concurrency) và hiệu năng. Dùng cho mọi thay đổi code C++. PHẢI được dùng cho các dự án C++.
+description: Review code C++. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

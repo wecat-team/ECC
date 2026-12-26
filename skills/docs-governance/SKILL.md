@@ -3,6 +3,7 @@ name: docs-governance
 description: Định tuyến các yêu cầu quản trị tài liệu (documentation governance) chung đến các skill ECC hiện có và chạy một audit chỉ đọc, tùy chọn bật (opt-in), về vai trò tài liệu đã ánh xạ, liên kết, chỉ mục ADR và tham chiếu bằng chứng. Dùng khi người dùng yêu cầu documentation governance, tổ chức tri thức dự án, tính toàn vẹn tài liệu hoặc một audit docs xác định (deterministic) mà không nêu tên skill hẹp hơn.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Documentation Governance Router

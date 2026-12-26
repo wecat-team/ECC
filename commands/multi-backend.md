@@ -1,5 +1,6 @@
 ---
 description: Chạy workflow đa model tập trung vào backend cho API, thuật toán, dữ liệu và business logic.
+disable-model-invocation: true
 ---
 
 # Backend - Phát triển tập trung vào Backend

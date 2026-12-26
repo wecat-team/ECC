@@ -3,6 +3,7 @@ name: mysql-patterns
 description: Các pattern về schema, truy vấn, indexing, transaction, replication và connection pool của MySQL và MariaDB cho backend production. Dùng khi thiết kế schema và index cho MySQL hoặc MariaDB, hoặc khi một truy vấn, transaction hay replica bị lag.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # MySQL Patterns

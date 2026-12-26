@@ -3,6 +3,7 @@ name: unified-memory
 description: Chia sẻ context bền vững, có thể kiểm tra và các handoff giữa Claude, Codex, Hermes, Cursor, OpenCode và các agent khác thông qua ECC Memory Vault cục bộ. Dùng khi một agent cần lưu trạng thái công việc, chuyển giao context, tiếp tục task của agent khác, hoặc tìm kiếm tri thức dự án dùng chung.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Unified Memory

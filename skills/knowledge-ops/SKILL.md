@@ -3,6 +3,7 @@ name: knowledge-ops
 description: Quản lý knowledge base, nạp dữ liệu (ingestion), đồng bộ và truy xuất trên nhiều tầng lưu trữ (file local, MCP memory, vector store, Git repo). Dùng khi người dùng muốn lưu, sắp xếp, đồng bộ, loại bỏ trùng lặp hoặc tìm kiếm trên các hệ thống tri thức của mình.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Knowledge Operations

@@ -3,6 +3,7 @@ name: jpa-patterns
 description: "Các pattern JPA/Hibernate cho thiết kế entity, quan hệ, tối ưu query, transaction, auditing, indexing, pagination và pooling trong Spring Boot. Dùng khi thiết kế JPA entity hoặc quan hệ, hoặc khi cần sửa một query Hibernate, transaction hay vấn đề N+1."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern JPA/Hibernate

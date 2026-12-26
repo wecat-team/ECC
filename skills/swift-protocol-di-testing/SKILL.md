@@ -3,6 +3,7 @@ name: swift-protocol-di-testing
 description: Dependency injection dựa trên protocol cho code Swift dễ test — mock file system, network và API bên ngoài bằng các protocol chuyên biệt và Swift Testing. Dùng khi code Swift cần test và phải mock file system, network hoặc API bên ngoài.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Swift Protocol-Based Dependency Injection for Testing

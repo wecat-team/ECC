@@ -1,6 +1,6 @@
 ---
 name: fastapi-reviewer
-description: Review ứng dụng FastAPI về tính đúng đắn của async, dependency injection, schema Pydantic, bảo mật, chất lượng OpenAPI, kiểm thử và mức độ sẵn sàng cho production.
+description: Review ứng dụng FastAPI. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

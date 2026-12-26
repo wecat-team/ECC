@@ -1,5 +1,6 @@
 ---
 description: Điều phối việc xây dựng một tính năng hoàn toàn mới từ đầu đến cuối — nghiên cứu, lập kế hoạch, TDD, review, commit có cổng kiểm soát. Wrapper khởi chạy skill orch-add-feature.
+disable-model-invocation: true
 ---
 
 # /orch-add-feature

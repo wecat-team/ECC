@@ -1,5 +1,6 @@
 ---
 description: Kiểm tra trạng thái vòng lặp đang hoạt động, tiến độ, tín hiệu lỗi và can thiệp được đề xuất.
+disable-model-invocation: true
 ---
 
 # Lệnh Loop Status

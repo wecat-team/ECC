@@ -1,5 +1,6 @@
 ---
 description: Chạy workflow đa model tập trung vào frontend cho component, layout, animation và trau chuốt UI.
+disable-model-invocation: true
 ---
 
 # Frontend - Phát triển tập trung vào Frontend

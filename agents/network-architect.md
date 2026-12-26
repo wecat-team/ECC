@@ -1,6 +1,6 @@
 ---
 name: network-architect
-description: Thiết kế kiến trúc mạng doanh nghiệp hoặc đa site từ các yêu cầu, dùng các skill mạng hiện có cho chi tiết chuyên sâu về routing, validation, tự động hóa và troubleshooting.
+description: Thiết kế mạng doanh nghiệp hoặc đa site. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep
 model: sonnet
 ---

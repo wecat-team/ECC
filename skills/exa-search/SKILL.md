@@ -3,6 +3,7 @@ name: exa-search
 description: Tìm kiếm neural qua Exa MCP cho nghiên cứu web, code và công ty. Dùng khi người dùng cần tìm kiếm web, ví dụ code, thông tin công ty, tra cứu người, hoặc nghiên cứu chuyên sâu bằng AI với công cụ tìm kiếm neural của Exa.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Exa Search

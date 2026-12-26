@@ -1,5 +1,6 @@
 ---
 description: Phân tích coverage, xác định khoảng trống và tạo các test còn thiếu để đạt ngưỡng mục tiêu.
+disable-model-invocation: true
 ---
 
 # Test Coverage

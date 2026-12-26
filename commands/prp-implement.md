@@ -1,6 +1,7 @@
 ---
 description: Thực thi một kế hoạch triển khai với các vòng lặp validation nghiêm ngặt
 argument-hint: <path/to/plan.md>
+disable-model-invocation: true
 ---
 
 > Phỏng theo PRPs-agentic-eng của Wirasm. Thuộc chuỗi workflow PRP.

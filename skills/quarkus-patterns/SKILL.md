@@ -3,6 +3,7 @@ name: quarkus-patterns
 description: Các pattern kiến trúc Quarkus 3.x LTS với Camel cho messaging, thiết kế RESTful API, CDI service, data access với Panache và xử lý bất đồng bộ (async). Dùng cho công việc backend Java Quarkus với kiến trúc event-driven. Dùng khi xây dựng hoặc review một Quarkus service, đặc biệt với Camel messaging hoặc Panache data access.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern phát triển Quarkus

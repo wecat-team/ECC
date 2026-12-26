@@ -1,6 +1,7 @@
 ---
 name: generating-python-installer
 description: "Chuyên gia installer Python cấp thương mại cho Windows: biên dịch cực hạn bằng Nuitka, làm gọn dist, phân tích footprint DLL và đóng gói Inno Setup để tạo ra installer nhỏ nhất, nhanh nhất. Dùng khi một ứng dụng Python phải được phát hành dưới dạng installer Windows tối thiểu, khởi động nhanh; không dùng cho việc chuyển script thành exe cơ bản. 中文触发：Nuitka 极限优化、Python 商业打包、极限编译 Python、dist 瘦身、DLL 分析、最小安装包、最快启动、商业级打包风格"
+disable-model-invocation: true
 ---
 
 # Tạo Python Installer (Cấp thương mại)

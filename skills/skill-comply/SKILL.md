@@ -4,6 +4,7 @@ description: "Trực quan hóa việc skill, rule và agent definition có thự
 metadata:
   origin: ECC
 tools: Read, Bash
+disable-model-invocation: true
 ---
 
 # skill-comply: Đo lường mức độ tuân thủ tự động

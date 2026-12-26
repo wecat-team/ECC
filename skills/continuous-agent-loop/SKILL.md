@@ -3,6 +3,7 @@ name: continuous-agent-loop
 description: Các pattern cho vòng lặp agent tự trị liên tục với quality gate, eval và cơ chế phục hồi. Dùng khi chạy một vòng lặp agent phải tự kiểm tra, chặn theo eval và phục hồi sau lỗi.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Continuous Agent Loop

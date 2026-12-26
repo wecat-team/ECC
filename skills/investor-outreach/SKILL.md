@@ -3,6 +3,7 @@ name: investor-outreach
 description: Soạn cold email, đoạn giới thiệu warm intro, follow-up, email cập nhật và các thông điệp gửi nhà đầu tư khi gọi vốn. Dùng khi người dùng muốn tiếp cận angel, VC, nhà đầu tư chiến lược hoặc accelerator và cần thông điệp ngắn gọn, cá nhân hóa, hướng đến nhà đầu tư.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Investor Outreach

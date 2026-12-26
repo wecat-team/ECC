@@ -1,6 +1,7 @@
 ---
 description: Code review — các thay đổi local chưa commit hoặc GitHub PR (truyền số PR/URL để vào chế độ PR). Dùng cho review theo checklist từng bước kiểu PRP; để chạy nhiều agent dùng /review-pr, và để chạy Workflow có xác minh đối kháng (adversarially-verified) dùng /orch-review.
 argument-hint: "[pr-number | pr-url | blank for local review]"
+disable-model-invocation: true
 ---
 
 # Code Review

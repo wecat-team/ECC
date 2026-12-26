@@ -3,6 +3,7 @@ name: android-clean-architecture
 description: Các pattern Clean Architecture cho dự án Android và Kotlin Multiplatform — cấu trúc module, quy tắc dependency, UseCase, Repository và pattern cho data layer. Dùng khi tổ chức module, layer hoặc luồng dữ liệu trong một dự án Android hoặc KMP.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Android Clean Architecture

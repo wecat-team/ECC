@@ -1,5 +1,6 @@
 ---
 description: Sửa từng bước các lỗi Dart analyzer và lỗi build Flutter. Gọi agent dart-build-resolver để sửa tối thiểu, chính xác.
+disable-model-invocation: true
 ---
 
 # Flutter Build và Fix

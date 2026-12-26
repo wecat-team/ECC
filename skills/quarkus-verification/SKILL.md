@@ -3,6 +3,7 @@ name: quarkus-verification
 description: "Vòng lặp kiểm chứng (verification loop) cho dự án Quarkus: build, phân tích tĩnh (Checkstyle, PMD, SpotBugs), test với coverage JaCoCo, quét bảo mật dependency và container bằng OWASP, biên dịch native GraalVM, health check và kiểm tra config. Dùng khi kiểm chứng một Quarkus service trước PR, sau refactor lớn hoặc nâng cấp dependency, hoặc trước khi deploy."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Vòng lặp kiểm chứng cho Quarkus

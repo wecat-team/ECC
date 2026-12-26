@@ -1,6 +1,6 @@
 ---
 name: network-config-reviewer
-description: Review cấu hình router và switch về bảo mật, tính đúng đắn, tham chiếu cũ (stale), các lệnh rủi ro trong change window và thiếu các chốt chặn vận hành.
+description: Review cấu hình router và switch. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep
 model: sonnet
 ---

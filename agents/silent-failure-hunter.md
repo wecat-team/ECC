@@ -1,6 +1,6 @@
 ---
 name: silent-failure-hunter
-description: Review code để tìm lỗi âm thầm (silent failure), lỗi bị nuốt, fallback tồi và việc thiếu truyền lỗi (error propagation).
+description: Tìm lỗi bị nuốt và fallback che lỗi. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 model: sonnet
 tools: Read, Grep, Glob, Bash
 ---

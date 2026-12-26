@@ -3,6 +3,7 @@ name: kotlin-ktor-patterns
 description: "Các pattern Ktor server bao gồm routing DSL, plugin, authentication, Koin DI, kotlinx.serialization, WebSockets và testing với testApplication. Dùng khi xây dựng Ktor server — routing, plugin, auth, DI, serialization hoặc test."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern Ktor Server

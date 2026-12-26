@@ -3,6 +3,7 @@ name: homelab-network-readiness
 description: Checklist sẵn sàng cho phân đoạn VLAN homelab, lọc DNS cục bộ (Pi-hole, AdGuard Home) và truy cập từ xa kiểu WireGuard. Dùng khi lập kế hoạch hoặc review thay đổi mạng gia đình — tách một mạng phẳng thành các VLAN trusted, IoT, guest hoặc management, chuyển DHCP sang resolver cục bộ, hoặc thêm truy cập VPN — trước khi thay đổi cấu hình router, firewall, DHCP hoặc VPN.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Homelab Network Readiness

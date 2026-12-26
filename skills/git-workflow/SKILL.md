@@ -3,6 +3,7 @@ name: git-workflow
 description: Pattern workflow Git gồm chiến lược branching, quy ước commit, giữ lịch sử sạch và dễ đọc, dọn commit cục bộ trước khi merge, merge vs rebase, giải quyết conflict và best practice phát triển cộng tác cho nhóm mọi quy mô. Dùng khi chọn chiến lược branching, viết quy ước commit, dọn lịch sử trước pull request, quyết định merge hay rebase, hoặc giải quyết conflict.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern Workflow Git

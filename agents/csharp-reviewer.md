@@ -1,6 +1,6 @@
 ---
 name: csharp-reviewer
-description: Chuyên gia review code C# về quy ước .NET, pattern async, bảo mật, nullable reference type và hiệu năng. Dùng cho mọi thay đổi code C#. PHẢI được dùng cho các dự án C#.
+description: Review code C#. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

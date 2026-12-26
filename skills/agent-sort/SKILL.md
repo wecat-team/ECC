@@ -3,6 +3,7 @@ name: agent-sort
 description: Xây dựng kế hoạch cài đặt ECC có bằng chứng cho một repo cụ thể bằng cách phân loại skill, command, rule, hook và các phần bổ sung vào hai nhóm DAILY và LIBRARY thông qua các lượt review song song có nhận biết repo. Dùng khi cần cắt gọn ECC theo đúng những gì dự án thực sự cần thay vì nạp toàn bộ bundle.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Agent Sort

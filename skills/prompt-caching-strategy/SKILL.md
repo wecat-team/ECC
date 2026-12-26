@@ -5,6 +5,7 @@ metadata:
   origin: community
   author: cyberspace-cs
   version: "1.0.0"
+disable-model-invocation: true
 ---
 
 # Prompt Caching Strategy

@@ -3,6 +3,7 @@ name: product-capability
 description: Chuyển ý định trong PRD, yêu cầu roadmap hoặc thảo luận sản phẩm thành một kế hoạch capability sẵn sàng triển khai, làm rõ các ràng buộc, invariant, interface và quyết định còn bỏ ngỏ trước khi bắt đầu công việc đa service. Dùng khi người dùng cần một lane PRD-sang-SRS thuần ECC thay vì văn bản lập kế hoạch mơ hồ.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Product Capability

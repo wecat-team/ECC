@@ -1,5 +1,6 @@
 ---
 description: Điều hướng các agent, skill, command, hook, install profile và tài liệu hiện có của ECC từ bề mặt repo thực tế. Đây là điểm vào dạng slash command cho việc điều hướng; skill ecc-guide cung cấp cùng bản đồ này để dùng theo yêu cầu trong hội thoại.
+disable-model-invocation: true
 ---
 
 # /ecc-guide

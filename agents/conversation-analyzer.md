@@ -1,6 +1,6 @@
 ---
 name: conversation-analyzer
-description: Dùng agent này khi phân tích transcript hội thoại để tìm các hành vi đáng ngăn chặn bằng hook. Được kích hoạt bởi /hookify khi không có đối số.
+description: Phân tích transcript để tìm hành vi nên chặn bằng hook, cho lệnh hookify. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 model: haiku
 tools: Read, Grep
 ---

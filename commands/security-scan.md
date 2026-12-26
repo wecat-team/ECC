@@ -2,6 +2,7 @@
 description: Chạy AgentShield trên các bề mặt agent, hook, MCP, permission và secret. Đây là điểm vào dạng slash-command cho lượt audit đó; hãy ưu tiên skill security-scan cho cùng lượt audit AgentShield trong hội thoại.
 agent: ecc:security-reviewer
 subtask: true
+disable-model-invocation: true
 ---
 
 # Lệnh Security Scan

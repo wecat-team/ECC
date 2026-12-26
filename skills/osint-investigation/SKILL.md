@@ -4,6 +4,7 @@ description: Phương pháp điều tra OSINT từ manh mối thưa thớt để
 license: CC-BY-SA-4.0
 metadata:
   origin: Adapted from shoyann/RZK-The-Hunter
+disable-model-invocation: true
 ---
 
 # OSINT Investigation

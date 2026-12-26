@@ -1,6 +1,7 @@
 ---
 description: Chạy Workflow native orch-review trên một diff (thay đổi cục bộ hoặc một GitHub PR) và báo cáo các phát hiện blocking so với advisory. Là bề mặt (surface) cho workflow orch-review. Dùng cho một lượt review đa chiều bằng native Workflow, được kiểm chứng đối kháng (adversarial) với fan-out và dedup; với lượt review theo checklist từng bước hãy dùng /code-review, và với lượt review đa agent hãy dùng /review-pr.
 argument-hint: "[pr-number | pr-url | để trống cho các thay đổi cục bộ chưa commit]"
+disable-model-invocation: true
 ---
 
 # /orch-review

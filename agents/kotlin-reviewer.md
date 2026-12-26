@@ -1,6 +1,6 @@
 ---
 name: kotlin-reviewer
-description: Code reviewer cho Kotlin và Android/KMP. Review code Kotlin về idiomatic pattern, an toàn coroutine, best practice của Compose, vi phạm clean architecture và các lỗi thường gặp trên Android.
+description: Review code Kotlin và Android. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

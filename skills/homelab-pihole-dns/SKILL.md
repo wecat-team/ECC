@@ -3,6 +3,7 @@ name: homelab-pihole-dns
 description: Cài đặt Pi-hole, quản lý blocklist, thiết lập DNS-over-HTTPS, tích hợp DHCP, bản ghi DNS cục bộ và khắc phục lỗi phân giải DNS trên mạng gia đình. Dùng khi tác vụ liên quan rõ ràng đến Pi-hole — cài đặt, quản lý blocklist, cấu hình DoH hoặc DHCP, thêm bản ghi DNS cục bộ, hoặc chẩn đoán phân giải DNS khi có Pi-hole trên đường đi.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Homelab Pi-hole DNS

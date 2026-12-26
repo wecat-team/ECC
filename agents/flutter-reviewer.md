@@ -1,6 +1,6 @@
 ---
 name: flutter-reviewer
-description: Reviewer code Flutter và Dart. Review code Flutter về best practice cho widget, pattern quản lý state, idiom Dart, cạm bẫy hiệu năng, khả năng truy cập (accessibility) và vi phạm clean architecture. Không phụ thuộc thư viện — hoạt động với mọi giải pháp quản lý state và tooling.
+description: Review code Flutter và Dart. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

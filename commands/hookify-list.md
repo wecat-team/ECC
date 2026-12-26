@@ -1,5 +1,6 @@
 ---
 description: Liệt kê tất cả rule hookify đã cấu hình
+disable-model-invocation: true
 ---
 
 Tìm và hiển thị tất cả rule hookify dưới dạng bảng có định dạng.

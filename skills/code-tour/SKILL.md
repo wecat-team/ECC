@@ -3,6 +3,7 @@ name: code-tour
 description: Tạo các file CodeTour `.tour` — walkthrough từng bước hướng theo persona, với anchor file và dòng thực tế. Dùng cho onboarding tour, architecture walkthrough, PR tour, RCA tour và các yêu cầu có cấu trúc kiểu "explain how this works". Dùng khi người dùng yêu cầu code tour, onboarding walkthrough, PR tour, hoặc giải thích cách một subsystem hoạt động.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Code Tour

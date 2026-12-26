@@ -3,6 +3,7 @@ name: prediction-market-oracle-research
 description: Nghiên cứu prediction market như nguồn dữ liệu hoặc tín hiệu oracle cho sản phẩm, agent, dashboard và thông tin hỗ trợ ra quyết định của doanh nghiệp. Dùng cho phân tích có căn cứ nguồn về xác suất hàm ý từ thị trường, các lưu ý và pattern tích hợp mà không đưa ra lời khuyên đầu tư. Dùng khi đánh giá prediction market làm nguồn dữ liệu hoặc tín hiệu oracle cho một sản phẩm, agent hoặc dashboard.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Prediction Market Oracle Research

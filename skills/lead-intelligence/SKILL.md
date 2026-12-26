@@ -3,6 +3,7 @@ name: lead-intelligence
 description: Pipeline lead intelligence và outreach thuần AI. Thay thế Apollo, Clay và ZoomInfo bằng chấm điểm tín hiệu do agent thực hiện, xếp hạng tương hỗ, tìm đường giới thiệu ấm (warm path), mô hình hóa giọng văn từ nguồn, và outreach theo từng kênh qua email, LinkedIn và X. Dùng khi người dùng muốn tìm, sàng lọc và tiếp cận các liên hệ giá trị cao.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Lead Intelligence

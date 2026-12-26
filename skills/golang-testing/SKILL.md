@@ -3,6 +3,7 @@ name: golang-testing
 description: Pattern testing Go gồm table-driven test, subtest, benchmark, fuzzing và test coverage. Tuân theo phương pháp TDD với thực hành Go idiomatic. Dùng khi viết test Go — table-driven case, subtest, benchmark, fuzzing hoặc coverage.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern Testing Go

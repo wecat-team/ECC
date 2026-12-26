@@ -2,6 +2,7 @@
 name: instinct-status
 description: Hiển thị các instinct đã học (project + global) kèm độ tin cậy
 command: true
+disable-model-invocation: true
 ---
 
 # Lệnh Instinct Status

@@ -3,6 +3,7 @@ name: security-scan
 description: Quét cấu hình Claude Code của bạn (thư mục .claude/) để tìm lỗ hổng bảo mật, cấu hình sai và rủi ro injection bằng AgentShield. Kiểm tra CLAUDE.md, settings.json, MCP server, hook và định nghĩa agent. Dùng khi audit một thư mục .claude/ — CLAUDE.md, settings.json, MCP server, hook hoặc định nghĩa agent.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Security Scan Skill

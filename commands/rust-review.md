@@ -1,5 +1,6 @@
 ---
 description: Code review Rust toàn diện về ownership, lifetime, xử lý lỗi, việc dùng unsafe và các pattern idiomatic. Gọi agent rust-reviewer.
+disable-model-invocation: true
 ---
 
 # Rust Code Review

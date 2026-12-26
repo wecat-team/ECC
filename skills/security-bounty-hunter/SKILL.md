@@ -4,6 +4,7 @@ description: Săn các lỗ hổng bảo mật có thể khai thác, đáng nh�
 metadata:
   version: "1.0.0"
   origin: ECC direct-port adaptation
+disable-model-invocation: true
 ---
 
 # Security Bounty Hunter

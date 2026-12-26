@@ -3,6 +3,7 @@ name: production-audit
 description: Audit mức độ sẵn sàng cho production dựa trên bằng chứng cục bộ, dành cho app đã ship, review trước launch, kiểm tra sau merge, và các câu hỏi "cái gì sẽ hỏng trên prod?" mà không gửi dữ liệu repo tới dịch vụ audit bên ngoài. Dùng khi audit production readiness trước launch, sau một merge, hoặc khi được hỏi cái gì sẽ hỏng trên prod.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Production Audit

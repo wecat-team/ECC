@@ -3,6 +3,7 @@ name: finance-billing-ops
 description: Workflow xác thực sự thật về doanh thu, định giá, hoàn tiền, billing theo team và mô hình billing cho ECC, theo hướng bằng chứng trước tiên. Dùng khi người dùng muốn có snapshot doanh số, so sánh giá, chẩn đoán tính phí trùng lặp, hoặc thực trạng billing dựa trên code thay vì lời khuyên chung chung về thanh toán.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Finance Billing Ops

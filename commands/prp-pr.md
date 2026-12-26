@@ -1,6 +1,7 @@
 ---
 description: "Bí danh của /pr cho chuỗi workflow PRP. Dùng khi tạo pull request giữa chừng workflow PRP; ngoài ra hãy dùng /pr."
 argument-hint: "[base-branch] (mặc định: main)"
+disable-model-invocation: true
 ---
 
 # Tạo Pull Request

@@ -3,6 +3,7 @@ name: opensource-pipeline
 description: "Pipeline open-source: fork, làm sạch (sanitize) và đóng gói các dự án private để phát hành công khai an toàn. Nối chuỗi 3 agent (forker, sanitizer, packager). Từ khóa kích hoạt: '/opensource', 'open source this', 'make this public', 'prepare for open source'. Dùng khi một dự án private cần được fork, loại bỏ secret và đóng gói để phát hành công khai."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Open-Source Pipeline Skill

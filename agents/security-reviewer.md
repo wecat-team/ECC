@@ -1,6 +1,6 @@
 ---
 name: security-reviewer
-description: Chuyên gia phát hiện và khắc phục lỗ hổng bảo mật. Dùng CHỦ ĐỘNG sau khi viết code xử lý đầu vào của người dùng, authentication, API endpoint hoặc dữ liệu nhạy cảm. Đánh dấu secret, SSRF, injection, crypto không an toàn và các lỗ hổng OWASP Top 10.
+description: Chuyên gia phát hiện và khắc phục lỗ hổng bảo mật. Dùng sau khi viết code xử lý đầu vào của người dùng, authentication, API endpoint hoặc dữ liệu nhạy cảm. Đánh dấu secret, SSRF, injection, crypto không an toàn và các lỗ hổng OWASP Top 10.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

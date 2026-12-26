@@ -3,6 +3,7 @@ name: e2e-testing
 description: "Các pattern E2E testing với Playwright, Page Object Model, cấu hình, tích hợp CI/CD, quản lý artifact và chiến lược xử lý flaky test. Dùng khi viết Playwright test, cấu trúc page object, hoặc sửa các lần chạy E2E không ổn định (flaky) trong CI."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern E2E Testing

@@ -3,6 +3,7 @@ name: django-celery
 description: "Các pattern async task Django + Celery — cấu hình, thiết kế task, beat scheduling, retry, canvas workflow, monitoring và testing. Dùng khi thêm background job, scheduled task hoặc xử lý bất đồng bộ (async processing) vào ứng dụng Django."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern Async Task Django + Celery

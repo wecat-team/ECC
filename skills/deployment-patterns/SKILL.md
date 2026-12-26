@@ -3,6 +3,7 @@ name: deployment-patterns
 description: Các workflow deploy, pattern CI/CD pipeline, container hóa bằng Docker, health check, chiến lược rollback và checklist sẵn sàng production cho ứng dụng web. Dùng khi thiết lập CI/CD, container hóa một ứng dụng hoặc kiểm tra mức độ sẵn sàng production trước khi release.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Deployment Patterns

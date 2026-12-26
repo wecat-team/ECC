@@ -1,5 +1,6 @@
 ---
 description: Sửa dần các lỗi build React (Vite, webpack, Next.js, CRA, Parcel, esbuild, Bun) — lỗi compile JSX/TSX, hydration mismatch, lỗi ranh giới server/client component, thiếu type. Gọi agent react-build-resolver để sửa tối thiểu, chính xác.
+disable-model-invocation: true
 ---
 
 # React Build and Fix

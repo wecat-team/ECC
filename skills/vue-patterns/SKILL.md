@@ -2,6 +2,7 @@
 name: vue-patterns
 description: Các pattern Vue.js 3 Composition API, kiến trúc component, best practice về reactivity, quản lý state bằng Pinia, điều hướng Vue Router và các pattern SSR của Nuxt. Kích hoạt cho dự án Vue, Nuxt, Vite hoặc Pinia. Dùng khi xây dựng hoặc review code Vue 3, Nuxt hoặc Pinia — Composition API, reactivity hoặc điều hướng router.
 origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern và best practice Vue.js

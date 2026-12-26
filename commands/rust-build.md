@@ -1,5 +1,6 @@
 ---
 description: Sửa dần các lỗi build Rust, vấn đề borrow checker và vấn đề dependency. Gọi agent rust-build-resolver để sửa tối thiểu, chính xác.
+disable-model-invocation: true
 ---
 
 # Rust Build and Fix

@@ -1,6 +1,6 @@
 ---
 name: opensource-forker
-description: Fork bất kỳ dự án nào để open-source. Sao chép file, loại bỏ secret và credential (20+ pattern), thay các tham chiếu nội bộ bằng placeholder, tạo .env.example và làm sạch lịch sử git. Giai đoạn đầu tiên của skill opensource-pipeline.
+description: Fork và làm sạch dự án để open-source, bước 1 của opensource-pipeline. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: haiku
 ---

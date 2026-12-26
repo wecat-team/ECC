@@ -1,6 +1,7 @@
 ---
 name: terminal-opener
 description: Mở một executable cùng mảng đối số của nó trong một cửa sổ terminal hiển thị thông qua một launch plan có thể tái sử dụng, không qua shell, với các chế độ dry-run, JSON, phát hiện khả năng (capability detection), fallback detached và khôi phục độc lập. Dùng khi Codex cần mở một CLI tương tác, phiên SSH, tiến trình phát triển cục bộ, sandbox hoặc lệnh dựa trên argv khác trong một terminal mới của máy host; chẩn đoán xem có terminal được hỗ trợ hay không; hoặc đưa ra kế hoạch có thể hành động khi terminal được yêu cầu không được hỗ trợ.
+disable-model-invocation: true
 ---
 
 # Terminal Opener

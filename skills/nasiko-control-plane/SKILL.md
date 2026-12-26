@@ -1,6 +1,7 @@
 ---
 name: nasiko-control-plane
 description: Quản lý vòng đời Nasiko CLI (thử nghiệm) thông qua ECC — kiểm tra trạng thái chỉ đọc, cài đặt phiên bản đã pin và được kiểm định khi có sự đồng ý kèm xem trước dry-run, và gỡ cài đặt có kiểm tra quyền sở hữu, trong ranh giới tường minh về telemetry và secret. Dùng khi người dùng yêu cầu cài đặt, kiểm tra hoặc gỡ bỏ Nasiko CLI, hoặc kiểm tra xem nó có hiện diện không.
+disable-model-invocation: true
 ---
 
 # Nasiko CLI Lifecycle Bridge

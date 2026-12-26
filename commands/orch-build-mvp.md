@@ -1,5 +1,6 @@
 ---
 description: Điều phối việc khởi tạo một MVP chạy được từ tài liệu thiết kế/spec — tiếp nhận, chia lát cắt, scaffold, TDD, review, commit có cổng kiểm soát (tái sử dụng GAN harness). Wrapper cho skill orch-build-mvp.
+disable-model-invocation: true
 ---
 
 # /orch-build-mvp

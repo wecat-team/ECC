@@ -1,5 +1,6 @@
 ---
 description: Bật hoặc tắt các rule hookify theo cách tương tác
+disable-model-invocation: true
 ---
 
 Bật hoặc tắt các rule hookify hiện có theo cách tương tác.

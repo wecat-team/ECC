@@ -1,6 +1,6 @@
 ---
 name: ecc-guide
-description: "Trả lời các câu hỏi về ECC bằng cách đọc trực tiếp bề mặt repo — agents, skills, commands, hooks, rules, install profile và docs — thay vì dựa vào trí nhớ. Dùng khi người dùng hỏi ECC gồm những gì, cách cài đặt hoặc reset, skill hay command nào phù hợp với một task, hoặc cách onboarding dự án hoạt động."
+description: Đề xuất skill hoặc lệnh ECC hợp với việc người dùng đang nhờ. ECC còn hơn 350 skill và lệnh chuyên đề không hiện trong danh sách skill (React, Next.js, Python, Go, API, test, bảo mật, deploy, video, marketing, y tế, tài chính, mạng...). Dùng khi bắt đầu một việc lớn hoặc chuyên biệt mà chưa skill nào trong danh sách khớp, khi người dùng hỏi nên dùng skill nào, hoặc hỏi cách cài và dùng ECC.
 metadata:
   origin: community
 ---
@@ -8,6 +8,17 @@ metadata:
 # Hướng dẫn ECC
 
 Dùng skill này khi người dùng cần được giúp hiểu, điều hướng, cài đặt hoặc chọn các phần của ECC.
+
+## Đề xuất skill cho việc đang làm
+
+Phần lớn skill và lệnh ECC không hiện trong danh sách skill của Claude Code, nên người dùng không biết là có. Việc của bạn là tìm giúp và đề xuất.
+
+1. Đọc `references/muc-luc.md` trong thư mục skill này: tên của mọi skill và lệnh đang ẩn, xếp theo chủ đề.
+2. Chọn tối đa 3 mục có vẻ hợp, rồi đọc dòng `description` của từng mục: skill ở `../<tên>/SKILL.md`, lệnh ở `../../commands/<tên>.md`. Loại mục không thật sự giúp được việc này.
+3. Đề xuất ngắn gọn, mục hợp nhất trước, mỗi mục một dòng: `/ecc:<tên>`, vì sao hợp, dùng thì được thêm gì.
+4. Người dùng gõ `/ecc:<tên>`, hoặc chỉ cần đồng ý bằng lời. Đồng ý bằng lời thì đọc thẳng file của mục đó và làm theo, vì Skill tool sẽ từ chối mục đang ẩn.
+
+Không có mục nào hợp thì làm việc luôn, không cần nhắc tới ECC. Mỗi việc chỉ đề xuất một lần, và không đề xuất lại mục người dùng đã bỏ qua. Việc nhỏ thì làm ngay, không dừng lại để đề xuất.
 
 ## Khi nào dùng
 

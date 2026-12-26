@@ -1,5 +1,6 @@
 ---
 description: Trích xuất các pattern tái sử dụng từ phiên hiện tại và lưu chúng thành skill ứng viên hoặc hướng dẫn. Dùng để review một phiên theo yêu cầu và lưu lại một file skill đã được duyệt; continuous-learning-v2 là một hệ thống riêng, có thể cấu hình, quan sát hook Stop/PreToolUse/PostToolUse và tiến hóa instinct (observer nền bị tắt theo mặc định) và không phải là bản tương đương tự động của command này.
+disable-model-invocation: true
 ---
 
 # /learn - Trích xuất pattern tái sử dụng

@@ -3,6 +3,7 @@ name: autonomous-agent-harness
 description: Biến Claude Code thành một hệ thống agent tự trị hoàn toàn với memory bền vững, tác vụ theo lịch, computer use và hàng đợi tác vụ. Thay thế các framework agent độc lập (Hermes, AutoGPT) bằng cách tận dụng cron, dispatch, MCP tool và memory có sẵn của Claude Code. Dùng khi người dùng muốn vận hành tự trị liên tục, tác vụ theo lịch hoặc một vòng lặp agent tự điều hướng.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Autonomous Agent Harness

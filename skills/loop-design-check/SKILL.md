@@ -3,6 +3,7 @@ name: loop-design-check
 description: "Thiết kế một agent loop hướng mục tiêu hoặc review một loop để tìm các kiểu hỏng: quay vòng vô ích (spinning), lách verifier theo Goodhart, hoặc chạy một đáp án sai đến cùng. Bao gồm mục tiêu máy có thể phán định, các loại loop, khung plan/build/judge và cách phòng ngừa loop chạy mất kiểm soát; phần nối cơ chế nằm ở autonomous-loops. Dùng khi thiết kế, viết hoặc kiểm tra một agent loop. 中文触发：写 loop、设计 loop、做一个 loop、检查 loop 对不对、loop 体检、loop 会不会跑飞、可判定目标、五个崩法、plan build judge。"
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Thiết kế + Review Loop

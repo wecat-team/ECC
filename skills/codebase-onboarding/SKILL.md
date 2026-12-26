@@ -3,6 +3,7 @@ name: codebase-onboarding
 description: Phân tích một codebase lạ và tạo hướng dẫn onboarding có cấu trúc gồm bản đồ kiến trúc, các entry point chính, convention và một CLAUDE.md khởi đầu. Dùng khi tham gia dự án mới hoặc thiết lập Claude Code lần đầu trong một repo.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Codebase Onboarding

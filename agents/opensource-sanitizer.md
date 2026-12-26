@@ -1,6 +1,6 @@
 ---
 name: opensource-sanitizer
-description: Xác minh một bản fork open-source đã được làm sạch hoàn toàn trước khi phát hành. Quét secret bị rò rỉ, PII, tham chiếu nội bộ và các file nguy hiểm bằng 20+ regex pattern. Tạo báo cáo PASS/FAIL/PASS-WITH-WARNINGS. Giai đoạn thứ hai của skill opensource-pipeline. Dùng CHỦ ĐỘNG trước mọi lần phát hành công khai.
+description: Kiểm tra bản fork không còn secret, bước 2 của opensource-pipeline. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

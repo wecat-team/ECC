@@ -1,6 +1,6 @@
 ---
 name: network-troubleshooter
-description: Chẩn đoán các triệu chứng về kết nối mạng, routing, DNS, interface và policy bằng workflow theo tầng OSI ở chế độ chỉ đọc, kèm tóm tắt nguyên nhân gốc có bằng chứng.
+description: Chẩn đoán sự cố mạng, chỉ đọc. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Bash, Grep
 model: sonnet
 ---

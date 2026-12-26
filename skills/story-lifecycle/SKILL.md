@@ -4,6 +4,7 @@ description: "Quản lý vòng lặp phát triển epic → story → sprint d�
 metadata:
   origin: community
   inspired-by: bmad-method (bmad-create-epics-and-stories, bmad-dev-story, bmad-sprint-planning)
+disable-model-invocation: true
 ---
 
 # Story Lifecycle

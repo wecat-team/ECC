@@ -1,6 +1,7 @@
 ---
 description: Tạo báo cáo chi phí Claude Code local từ log metrics của cost-tracker trong ECC. Dùng để xem tóm tắt trên terminal hoặc xuất CSV phần chi tiêu đã theo dõi; skill cost-tracking dùng cùng log metrics này cho các câu hỏi về chi phí/ngân sách theo yêu cầu trong hội thoại.
 argument-hint: "[csv]"
+disable-model-invocation: true
 ---
 
 # Cost Report

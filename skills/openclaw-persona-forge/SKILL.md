@@ -3,6 +3,7 @@ name: openclaw-persona-forge
 description: "Tạo trọn bộ phương án \"linh hồn tôm hùm\" cho OpenClaw AI Agent. Dựa trên sở thích của người dùng hoặc rút thẻ ngẫu nhiên, xuất ra định vị danh tính, mô tả linh hồn (SOUL.md), quy tắc giới hạn theo vai, tên và prompt sinh ảnh avatar. Nếu môi trường hiện tại có skill sinh ảnh đã được kiểm duyệt, có thể tự động tạo ảnh avatar theo phong cách thống nhất. Dùng khi người dùng cần tạo, thiết kế hoặc tùy biến linh hồn tôm hùm OpenClaw. Không áp dụng cho: tinh chỉnh SOUL.md có sẵn, thiết kế nhân vật cho nền tảng không phải OpenClaw, Agent thuần công cụ không có tính cách. Từ khóa kích hoạt: 龙虾灵魂、虾魂、OpenClaw 灵魂、养虾灵魂、龙虾角色、龙虾定位、龙虾剧本杀角色、龙虾游戏角色、龙虾 NPC、龙虾性格、龙虾背景故事、lobster soul、lobster character、抽卡、随机龙虾、龙虾 SOUL、gacha. Dùng khi tạo, thiết kế hoặc tùy biến một persona tôm hùm OpenClaw — danh tính, SOUL.md, tên hoặc prompt avatar."
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # 龙虾灵魂锻造炉

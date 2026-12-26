@@ -1,6 +1,6 @@
 ---
 name: comment-analyzer
-description: Phân tích comment trong code về độ chính xác, độ đầy đủ, khả năng bảo trì và rủi ro comment lỗi thời (comment rot).
+description: Kiểm tra comment trong code có đúng và còn hợp thời không. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 model: haiku
 tools: Read, Grep, Glob
 ---

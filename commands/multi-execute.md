@@ -1,5 +1,6 @@
 ---
 description: Thực thi một kế hoạch triển khai đa model đồng thời giữ Claude là bên duy nhất được ghi vào filesystem.
+disable-model-invocation: true
 ---
 
 # Execute - Thực thi cộng tác đa model

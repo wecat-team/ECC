@@ -3,6 +3,7 @@ name: pytorch-patterns
 description: Các pattern và best practice deep learning với PyTorch để xây dựng training pipeline, kiến trúc model và data loading vững chắc, hiệu quả và có thể tái lập. Dùng khi viết hoặc review training loop, kiến trúc model hay data loading bằng PyTorch, hoặc khi một lần chạy không tái lập được.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # PyTorch Development Patterns

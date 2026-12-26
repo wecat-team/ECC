@@ -1,6 +1,6 @@
 ---
 name: java-reviewer
-description: Chuyên gia code review Java cho các dự án Spring Boot và Quarkus. Tự động phát hiện framework và áp dụng quy tắc review phù hợp. Bao gồm kiến trúc phân tầng, JPA/Panache, MongoDB, bảo mật và concurrency. PHẢI ĐƯỢC DÙNG cho mọi thay đổi code Java.
+description: Review code Java, Spring Boot và Quarkus. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

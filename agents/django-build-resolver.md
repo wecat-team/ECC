@@ -1,6 +1,6 @@
 ---
 name: django-build-resolver
-description: Chuyên gia xử lý lỗi build, migration và dependency của Django/Python. Sửa lỗi pip/Poetry, xung đột migration, lỗi import, vấn đề cấu hình Django và lỗi collectstatic với thay đổi tối thiểu. Dùng khi thiết lập hoặc khởi động Django thất bại.
+description: Sửa lỗi build, migration và dependency của Django. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

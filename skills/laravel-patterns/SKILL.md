@@ -3,6 +3,7 @@ name: laravel-patterns
 description: "Các pattern kiến trúc Laravel, routing/controller, Eloquent ORM, service layer, queue, event, caching và API resource cho ứng dụng production. Dùng khi xây dựng hoặc review ứng dụng Laravel — controller, Eloquent, service layer, queue hoặc API resource."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern phát triển Laravel

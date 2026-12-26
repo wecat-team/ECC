@@ -1,5 +1,6 @@
 ---
 description: Phát hiện hệ thống build của dự án và sửa dần dần các lỗi build/type bằng những thay đổi tối thiểu, an toàn.
+disable-model-invocation: true
 ---
 
 # Build và Fix

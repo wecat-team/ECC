@@ -1,6 +1,7 @@
 ---
 name: hookify-rules
 description: "Tạo và cấu hình hookify rule — các file markdown có YAML frontmatter, khớp với sự kiện bash, file, prompt hoặc stop bằng regex hoặc điều kiện và hiển thị thông báo warn/block cho agent. Dùng khi tạo hookify rule, viết cú pháp hook rule, cấu hình hookify, hoặc thêm các guardrail theo pattern như chặn lệnh nguy hiểm, chỉnh sửa .env hoặc debug code."
+disable-model-invocation: true
 ---
 
 # Viết Hookify Rule

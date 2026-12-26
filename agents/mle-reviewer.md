@@ -1,6 +1,6 @@
 ---
 name: mle-reviewer
-description: Reviewer machine-learning engineering cho production, về data contract, feature pipeline, khả năng tái lập khi training, đánh giá offline/online, model serving, monitoring và rollback. Dùng khi code ML, MLOps, huấn luyện model, inference, feature store hoặc evaluation thay đổi.
+description: Review pipeline machine learning cho production. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

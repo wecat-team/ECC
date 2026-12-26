@@ -3,6 +3,7 @@ name: taste-distillation
 description: Đo một tập video tham chiếu thành một style pack có thể tái sử dụng - chỉnh màu dưới dạng 3D LUT, nhịp cắt dưới dạng phân phối độ dài cảnh quay, hero still, overlay plate dạng screen-blend và một text spec cho model sinh. Dùng khi người dùng muốn nắm bắt look của footage tham chiếu, xây dựng một look có thể lặp lại, tạo asset từ video tham chiếu, hoặc tái tạo cách chỉnh màu và nhịp độ của ai đó.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Taste Distillation

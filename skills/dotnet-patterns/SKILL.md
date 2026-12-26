@@ -3,6 +3,7 @@ name: dotnet-patterns
 description: "Các pattern C# và .NET idiomatic, quy ước, dependency injection, async/await và best practice để xây dựng ứng dụng .NET vững chắc, dễ bảo trì. Dùng khi viết hoặc review code C# / .NET — DI, async hoặc các quy ước chung."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern phát triển .NET

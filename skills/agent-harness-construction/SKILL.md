@@ -3,6 +3,7 @@ name: agent-harness-construction
 description: Thiết kế và tối ưu action space, định nghĩa tool và định dạng observation của AI agent để tăng tỷ lệ hoàn thành. Dùng khi định nghĩa hoặc chỉnh sửa bộ tool, action space hoặc định dạng observation của một agent.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Agent Harness Construction

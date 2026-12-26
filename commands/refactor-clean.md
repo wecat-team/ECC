@@ -1,5 +1,6 @@
 ---
 description: Xác định và xóa dead code một cách an toàn, có kiểm chứng sau mỗi thay đổi.
+disable-model-invocation: true
 ---
 
 # Refactor Clean

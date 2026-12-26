@@ -1,5 +1,6 @@
 ---
 description: Publish một cập nhật epic đã được validate trở lại issue và cache cục bộ.
+disable-model-invocation: true
 ---
 
 # /epic-publish

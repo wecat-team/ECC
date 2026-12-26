@@ -1,5 +1,6 @@
 ---
 description: Đánh dấu epic ở trạng thái đã yêu cầu review, đã duyệt hoặc cần chỉnh sửa.
+disable-model-invocation: true
 ---
 
 # /epic-review

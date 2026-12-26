@@ -1,6 +1,7 @@
 ---
 name: liquid-glass-design
 description: Design system Liquid Glass của iOS 26 — vật liệu kính động với blur, phản chiếu và biến hình tương tác cho SwiftUI, UIKit và WidgetKit. Dùng khi xây dựng UI Liquid Glass của iOS 26 bằng SwiftUI, UIKit hoặc WidgetKit.
+disable-model-invocation: true
 ---
 
 # Liquid Glass Design System (iOS 26)

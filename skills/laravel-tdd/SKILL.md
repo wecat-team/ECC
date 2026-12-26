@@ -3,6 +3,7 @@ name: laravel-tdd
 description: Chiến lược kiểm thử Laravel với PHPUnit, Pest, model factory, HTTP test, kiểm thử xác thực Sanctum, mocking và coverage. Dùng khi viết test Laravel bằng PHPUnit hoặc Pest, hoặc khi phát triển một tính năng Laravel theo hướng test-first.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Kiểm thử Laravel với TDD

@@ -3,6 +3,7 @@ name: email-ops
 description: Workflow phân loại (triage) hộp thư, soạn nháp, xác minh việc gửi và follow-up an toàn với thư đã gửi cho ECC, theo hướng bằng chứng trước tiên. Dùng khi người dùng muốn sắp xếp email, soạn hoặc gửi qua giao diện mail thực, hoặc chứng minh những gì đã vào mục Sent.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Email Ops

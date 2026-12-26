@@ -3,6 +3,7 @@ name: skill-stocktake
 description: "Dùng khi audit chất lượng các skill và command của Claude. Hỗ trợ chế độ Quick Scan (chỉ các skill đã thay đổi) và Full Stocktake với đánh giá theo batch tuần tự bằng subagent."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # skill-stocktake

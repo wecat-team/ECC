@@ -6,6 +6,7 @@ origin: community
 author: KyawZinLatt
 metadata:
   version: "1.0.0"
+disable-model-invocation: true
 ---
 
 # ECC Recipes

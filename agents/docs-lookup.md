@@ -1,6 +1,6 @@
 ---
 name: docs-lookup
-description: Khi người dùng hỏi cách dùng một thư viện, framework hoặc API hoặc cần ví dụ code cập nhật, dùng Context7 MCP để lấy tài liệu hiện hành và trả lời kèm ví dụ. Gọi cho các câu hỏi về docs/API/setup.
+description: Tra tài liệu thư viện qua Context7 MCP. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, mcp__context7__resolve-library-id, mcp__context7__query-docs
 model: haiku
 ---

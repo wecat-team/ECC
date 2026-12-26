@@ -3,6 +3,7 @@ name: nutrient-document-processing
 description: Xử lý, chuyển đổi, OCR, trích xuất, che thông tin (redact), ký và điền tài liệu bằng Nutrient DWS API. Hoạt động với PDF, DOCX, XLSX, PPTX, HTML và hình ảnh. Dùng khi chuyển đổi, OCR, trích xuất, redact, ký hoặc điền tài liệu qua Nutrient DWS API.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Nutrient Document Processing

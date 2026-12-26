@@ -1,5 +1,6 @@
 ---
 description: Code review toàn diện cho Go về pattern idiomatic, an toàn đồng thời (concurrency), xử lý lỗi và bảo mật. Gọi agent go-reviewer.
+disable-model-invocation: true
 ---
 
 # Go Code Review

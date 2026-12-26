@@ -3,6 +3,7 @@ name: ai-first-engineering
 description: Mô hình vận hành kỹ thuật cho các team mà AI agent tạo ra phần lớn output triển khai. Dùng khi thiết lập quy trình team, review gate hoặc quy tắc ownership cho một codebase phần lớn do agent viết.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # AI-First Engineering

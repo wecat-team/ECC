@@ -4,6 +4,7 @@ description: "Ngăn AI lệch phong cách (style drift) trên các dự án lega
 metadata:
   origin: community
 allowed-tools: Read, Glob, Grep, Bash, Edit, Write, AskUserQuestion
+disable-model-invocation: true
 ---
 
 # Inherit Legacy Style

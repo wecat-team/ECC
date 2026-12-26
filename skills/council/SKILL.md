@@ -3,6 +3,7 @@ name: council
 description: Triệu tập một council bốn tiếng nói cho các quyết định mơ hồ, đánh đổi (tradeoff) và go/no-go. Dùng khi tồn tại nhiều con đường hợp lệ và bạn cần sự bất đồng có cấu trúc trước khi chọn.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Council

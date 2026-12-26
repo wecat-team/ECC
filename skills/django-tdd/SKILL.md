@@ -3,6 +3,7 @@ name: django-tdd
 description: "Chiến lược kiểm thử Django với pytest-django, phương pháp TDD, factory_boy, mocking, coverage và kiểm thử API Django REST Framework. Dùng khi viết test Django hoặc DRF với pytest-django, hoặc phát triển một tính năng Django theo hướng test-first."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Kiểm thử Django với TDD

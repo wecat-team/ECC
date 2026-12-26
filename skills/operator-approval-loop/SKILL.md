@@ -1,6 +1,7 @@
 ---
 name: operator-approval-loop
 description: Contract phê duyệt của operator với thông báo lưu hồ sơ nội bộ cho các tin nhắn gửi ra ngoài do agent soạn, bản nháp được hash, quyết định gắn khóa theo epoch, xác nhận gửi và biên nhận lưu bền vững, cùng một cổng baseline trước khi soạn nháp. Dùng khi agent soạn tin nhắn gửi đối tác bên ngoài và một operator là người phải phê duyệt, từ chối hoặc điều chỉnh từng lần gửi trước khi tin nhắn đi.
+disable-model-invocation: true
 ---
 
 # Operator Approval Loop

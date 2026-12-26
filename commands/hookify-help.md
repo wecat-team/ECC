@@ -1,5 +1,6 @@
 ---
 description: Nhận trợ giúp về hệ thống hookify
+disable-model-invocation: true
 ---
 
 Hiển thị tài liệu hookify đầy đủ.

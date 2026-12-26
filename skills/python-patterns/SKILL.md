@@ -3,6 +3,7 @@ name: python-patterns
 description: Các idiom Pythonic, chuẩn PEP 8, type hint và best practice để xây dựng ứng dụng Python vững chắc, hiệu quả và dễ bảo trì. Dùng khi viết hoặc review code Python và cần xác định cấu trúc idiomatic, typing hoặc PEP 8.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern phát triển Python

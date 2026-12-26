@@ -3,6 +3,7 @@ name: strategic-compact
 description: Gợi ý compact context thủ công tại các điểm hợp lý để giữ context xuyên suốt các giai đoạn của tác vụ, thay vì auto-compaction tùy tiện. Dùng khi một phiên làm việc sắp chạm giới hạn context và một giai đoạn của tác vụ là thời điểm tự nhiên để compact.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Skill Strategic Compact

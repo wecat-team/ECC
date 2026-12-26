@@ -3,6 +3,7 @@ name: agentic-engineering
 description: Làm việc như một agentic engineer với cách thực thi eval-first, phân rã tác vụ và định tuyến model có tính đến chi phí. Dùng khi lập kế hoạch hoặc thực thi công việc kỹ thuật mà agent sẽ đảm nhận từ đầu đến cuối.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Agentic Engineering

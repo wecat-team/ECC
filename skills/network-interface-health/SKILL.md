@@ -3,6 +3,7 @@ name: network-interface-health
 description: Chẩn đoán lỗi interface, drop, CRC, lệch duplex, flapping, vấn đề đàm phán tốc độ và xu hướng counter trên router, switch và host Linux. Dùng khi một interface có lỗi, drop, CRC, flapping hoặc lệch duplex hay tốc độ.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Network Interface Health

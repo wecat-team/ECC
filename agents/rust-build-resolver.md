@@ -1,6 +1,6 @@
 ---
 name: rust-build-resolver
-description: Chuyên gia xử lý lỗi build, biên dịch và dependency của Rust. Sửa lỗi cargo build, vấn đề borrow checker và sự cố Cargo.toml với thay đổi tối thiểu. Dùng khi build Rust thất bại.
+description: Sửa lỗi build Rust và Cargo. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

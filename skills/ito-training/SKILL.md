@@ -4,6 +4,7 @@ description: Inspect the availability of ML training on a completed Itô compute
 metadata:
   origin: ECC
   status: scaffold
+disable-model-invocation: true
 ---
 
 # Itô Training

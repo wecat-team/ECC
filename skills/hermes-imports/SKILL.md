@@ -3,6 +3,7 @@ name: hermes-imports
 description: Chuyển đổi các workflow vận hành Hermes cục bộ thành skill ECC đã làm sạch và artifact release-pack. Dùng khi chuẩn bị một workflow Hermes để tái sử dụng công khai trong ECC mà không làm rò rỉ trạng thái workspace riêng tư, credential hoặc đường dẫn chỉ có ở local.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Hermes Imports

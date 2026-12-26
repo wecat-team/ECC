@@ -3,6 +3,7 @@ name: springboot-patterns
 description: "Các pattern kiến trúc Spring Boot, thiết kế REST API, service phân tầng, data access, caching, xử lý bất đồng bộ và logging. Dùng cho công việc backend Java Spring Boot. Dùng khi xây dựng hoặc review backend Spring Boot — tầng REST, service, data access, caching hoặc xử lý async."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern phát triển Spring Boot

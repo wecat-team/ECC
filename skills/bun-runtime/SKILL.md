@@ -3,6 +3,7 @@ name: bun-runtime
 description: Bun làm runtime, package manager, bundler và test runner. Khi nào chọn Bun thay vì Node, ghi chú migration và hỗ trợ trên Vercel.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Bun Runtime

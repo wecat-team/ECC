@@ -2,6 +2,7 @@
 name: projects
 description: Liệt kê các project đã biết và thống kê instinct của từng project
 command: true
+disable-model-invocation: true
 ---
 
 # Lệnh Projects

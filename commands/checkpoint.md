@@ -1,5 +1,6 @@
 ---
 description: Tạo, xác minh hoặc liệt kê các checkpoint của workflow sau khi chạy các kiểm tra xác minh.
+disable-model-invocation: true
 ---
 
 # Lệnh Checkpoint

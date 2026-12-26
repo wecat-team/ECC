@@ -4,6 +4,7 @@ description: "Viết mục growth log (nhật ký học hỏi) rút ra các patt
 metadata:
   version: 1.1.0
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Kỹ năng Growth Log

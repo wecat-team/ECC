@@ -3,6 +3,7 @@ name: enterprise-agent-ops
 description: Các biện pháp kiểm soát vận hành cho hệ thống agent chạy lâu dài hoặc host trên cloud — vòng đời runtime (start, pause, stop, restart), observability (log, metric, trace), phạm vi an toàn theo least-privilege và kill switch, và quản lý thay đổi rollout/rollback với audit log cùng metric thành công/chi phí. Dùng khi chạy đội agent production trên PM2, systemd hoặc container cần monitoring, ứng phó sự cố hoặc deployment gate.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Enterprise Agent Ops

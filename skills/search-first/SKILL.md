@@ -3,6 +3,7 @@ name: search-first
 description: "Workflow nghiên cứu trước khi code: tìm trên npm/PyPI, MCP server, skill và GitHub các công cụ có sẵn trước khi viết code tùy chỉnh, rồi chọn dùng lại, mở rộng hoặc tự xây dựng. Khởi chạy agent researcher cho các nhu cầu không tầm thường. Dùng khi bắt đầu một tính năng, thêm dependency hoặc tích hợp, hoặc sắp viết một tiện ích có thể đã tồn tại."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # /search-first — Research Before You Code

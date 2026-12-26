@@ -2,6 +2,7 @@
 name: taste
 description: Lớp định hướng sáng tạo cho music video và bản edit ngắn thuộc dòng angelcore / cloud-trance / hyperpop — bộ từ vựng thẩm mỹ theo tên thể loại, hệ thống mood + màu sắc + ánh sáng, ngữ pháp edit khớp nhịp (beat-synced) và một pipeline nối các skill video của ECC từ tạo b-roll đến phân phối. Dùng khi một video phải mang cảm giác có chủ đích thay vì chỉ đơn thuần dùng được — music video, fancam, reel dựa trên moodboard, hoặc tạo định hướng hình ảnh nhất quán cho b-roll do AI sinh ra.
 origin: ECC
+disable-model-invocation: true
 ---
 
 # Taste

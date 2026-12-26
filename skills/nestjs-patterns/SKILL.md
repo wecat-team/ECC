@@ -3,6 +3,7 @@ name: nestjs-patterns
 description: Các pattern kiến trúc NestJS cho module, controller, provider, validation DTO, guard, interceptor, config và backend TypeScript cấp production. Dùng khi xây dựng hoặc review một backend NestJS — module, provider, validation DTO, guard hoặc interceptor.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern phát triển NestJS

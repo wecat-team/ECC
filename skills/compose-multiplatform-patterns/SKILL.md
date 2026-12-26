@@ -3,6 +3,7 @@ name: compose-multiplatform-patterns
 description: Các pattern Compose Multiplatform và Jetpack Compose cho dự án KMP — quản lý state, navigation, theming, hiệu năng và UI đặc thù theo nền tảng. Dùng khi xây dựng UI, state, navigation hoặc theming với Compose hoặc Jetpack Compose trong một dự án KMP.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern Compose Multiplatform

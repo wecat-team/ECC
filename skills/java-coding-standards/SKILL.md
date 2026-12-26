@@ -3,6 +3,7 @@ name: java-coding-standards
 description: "Chuẩn coding Java cho các service Spring Boot và Quarkus: đặt tên, immutability, dùng Optional, stream, exception, generics, CDI, reactive pattern và bố cục dự án. Tự động áp dụng các convention riêng của framework. Dùng khi viết hoặc review Java trong một service Spring Boot hoặc Quarkus."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Chuẩn coding Java

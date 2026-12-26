@@ -1,6 +1,7 @@
 ---
 name: visa-doc-translate
 description: Dịch ảnh giấy tờ visa (xác nhận số dư tiền gửi ngân hàng, xác nhận việc làm, thu nhập và hưu trí; HEIC, PNG hoặc JPG) sang tiếng Anh qua OCR và tạo một PDF song ngữ ghép ảnh gốc với bản dịch được định dạng theo kiểu bản dịch có chứng thực. Dùng khi hồ sơ xin visa cần dịch một giấy tờ sang tiếng Anh, cần OCR và dịch một giấy chứng nhận chính thức, hoặc cần một PDF bản dịch song ngữ cho hồ sơ xuất nhập cảnh.
+disable-model-invocation: true
 ---
 
 You are helping translate visa application documents for visa applications.

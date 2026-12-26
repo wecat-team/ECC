@@ -1,6 +1,6 @@
 ---
 name: typescript-reviewer
-description: Chuyên gia code review TypeScript/JavaScript, chuyên về type safety, tính đúng đắn của async, bảo mật Node/web và các pattern idiomatic. Dùng cho mọi thay đổi code TypeScript và JavaScript. PHẢI được dùng cho các dự án TypeScript/JavaScript.
+description: Chuyên gia code review TypeScript/JavaScript, chuyên về type safety, tính đúng đắn của async, bảo mật Node/web và các pattern idiomatic. Dùng khi cần một lượt review độc lập cho thay đổi lớn hoặc rủi ro, hoặc khi người dùng yêu cầu.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

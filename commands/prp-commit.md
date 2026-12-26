@@ -1,6 +1,7 @@
 ---
 description: "Commit nhanh với việc chọn file bằng ngôn ngữ tự nhiên — mô tả cần commit gì bằng lời thường"
 argument-hint: "[mô tả mục tiêu] (để trống = tất cả thay đổi)"
+disable-model-invocation: true
 ---
 
 # Smart Commit

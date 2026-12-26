@@ -3,6 +3,7 @@ name: crosspost
 description: Phân phối nội dung đa nền tảng trên X, LinkedIn, Threads và Bluesky. Chuyển thể nội dung theo từng nền tảng bằng các pattern của content-engine. Không bao giờ đăng nội dung giống hệt nhau giữa các nền tảng. Dùng khi người dùng muốn phân phối nội dung trên các nền tảng mạng xã hội.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Crosspost

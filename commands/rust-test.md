@@ -1,5 +1,6 @@
 ---
 description: Áp dụng quy trình TDD cho Rust. Viết test trước, sau đó triển khai. Xác minh coverage 80%+ với cargo-llvm-cov.
+disable-model-invocation: true
 ---
 
 # Lệnh Rust TDD

@@ -3,6 +3,7 @@ name: agent-security-hardening
 description: Hướng dẫn hardening bảo mật cho các framework AI agent xử lý nội dung không đáng tin cậy, gọi tool, ghi file trong workspace, quản lý định danh runtime hoặc xử lý credential. Dùng khi xây dựng hoặc review một agent runtime, worker tự trị, tool gateway, memory service hoặc triển khai agent multi-tenant. KHÔNG dùng cho bảo mật ứng dụng web nói chung hoặc kiểm thử tấn công (offensive testing).
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Agent Security Hardening

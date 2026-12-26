@@ -1,6 +1,7 @@
 ---
 name: brand-discovery
 description: Thực hiện một cuộc phỏng vấn nhận diện thương hiệu có cấu trúc, nhiều phiên và có thể tiếp tục, qua 8 module (mục đích, định vị, đối tượng, tính cách, giọng văn, câu chuyện, founder tension) bằng kỹ thuật laddering, 5 Whys và kỹ thuật phóng chiếu (projective), lưu câu trả lời xuống đĩa và tạo ra một brandbook tổng (90_SYNTHESIS.md). Dùng khi tạo mới hoặc tái định vị thương hiệu, brief cho designer hoặc người viết, hoặc biến hiểu biết ngầm của founder thành tường minh.
+disable-model-invocation: true
 ---
 
 # Brand Discovery

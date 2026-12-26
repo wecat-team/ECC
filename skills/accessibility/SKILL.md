@@ -3,6 +3,7 @@ name: accessibility
 description: Thiết kế, triển khai và audit UI accessible theo WCAG 2.2 Level AA trên Web, iOS và Android — ARIA role và label ngữ nghĩa, accessibility trait và hint, quản lý focus, độ tương phản, kích thước vùng chạm (target size) và hỗ trợ screen reader. Dùng khi xây dựng hoặc audit UI về tuân thủ accessibility, điều hướng bằng bàn phím hoặc hỗ trợ screen reader.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Accessibility (WCAG 2.2)

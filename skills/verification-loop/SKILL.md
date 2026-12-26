@@ -4,6 +4,7 @@ description: Chạy quy trình xác minh sáu giai đoạn cho công việc củ
 license: MIT
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Skill Verification Loop

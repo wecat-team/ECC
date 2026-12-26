@@ -1,5 +1,6 @@
 ---
 description: Code review toàn diện cho Kotlin về pattern idiomatic, null safety, an toàn coroutine và bảo mật. Gọi agent kotlin-reviewer.
+disable-model-invocation: true
 ---
 
 # Kotlin Code Review

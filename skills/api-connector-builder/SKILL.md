@@ -4,6 +4,7 @@ description: Xây dựng một API connector hoặc provider mới bằng cách 
 metadata:
   version: "1.0.0"
   origin: ECC direct-port adaptation
+disable-model-invocation: true
 ---
 
 # API Connector Builder

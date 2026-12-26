@@ -3,6 +3,7 @@ name: laravel-verification
 description: "Vòng lặp verification cho dự án Laravel: kiểm tra env, linting, phân tích tĩnh, test kèm coverage, quét bảo mật và mức độ sẵn sàng deploy. Dùng khi verify một dự án Laravel trước khi merge hoặc deploy — lint, static analysis, test, coverage, security."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Vòng lặp Verification cho Laravel

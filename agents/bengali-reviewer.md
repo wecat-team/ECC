@@ -1,6 +1,6 @@
 ---
 name: bengali-reviewer
-description: Review code xử lý văn bản tiếng Bengali (Bangla) về tính đúng đắn của Unicode, chuẩn hóa (normalization) phù hợp, xử lý theo đặc thù chữ viết (script-aware) và best practice quốc tế hóa (i18n). Dùng khi code xử lý, hiển thị hoặc lưu trữ văn bản Bengali.
+description: Review code xử lý văn bản tiếng Bengali. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob
 model: sonnet
 ---

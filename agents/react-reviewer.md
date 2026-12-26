@@ -1,6 +1,6 @@
 ---
 name: react-reviewer
-description: Chuyên gia code review React/JSX, chuyên về tính đúng đắn của hook, hiệu năng render, ranh giới server/client component, accessibility và bảo mật riêng của React. Dùng cho mọi thay đổi chạm vào file .tsx/.jsx hoặc logic component React. PHẢI được dùng cho các dự án React.
+description: Chuyên gia code review React/JSX, chuyên về tính đúng đắn của hook, hiệu năng render, ranh giới server/client component, accessibility và bảo mật riêng của React. Dùng khi cần một lượt review độc lập cho thay đổi lớn hoặc rủi ro, hoặc khi người dùng yêu cầu.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

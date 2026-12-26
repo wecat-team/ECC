@@ -1,6 +1,6 @@
 ---
 name: php-reviewer
-description: Chuyên gia code review PHP, chuyên về tuân thủ PSR-12, hệ thống type của PHP, pattern Eloquent ORM, bảo mật và hiệu năng. Dùng cho mọi thay đổi code PHP. PHẢI ĐƯỢC DÙNG cho các dự án PHP.
+description: Review code PHP. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

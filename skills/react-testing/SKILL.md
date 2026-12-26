@@ -3,6 +3,7 @@ name: react-testing
 description: Kiểm thử component React với React Testing Library, Vitest/Jest, MSW để mock mạng, kiểm tra accessibility bằng axe, và ranh giới quyết định giữa component test với E2E (Playwright/Cypress). Dùng khi viết hoặc sửa test cho component, hook hoặc page React.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # React Testing

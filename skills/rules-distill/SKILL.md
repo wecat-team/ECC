@@ -3,6 +3,7 @@ name: rules-distill
 description: "Quét các skill để trích xuất những nguyên tắc xuyên suốt và chưng cất (distill) chúng thành rule — thêm vào, sửa đổi hoặc tạo file rule mới. Dùng khi cùng một nguyên tắc lặp lại ở nhiều skill và nên nằm trong file rule."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Rules Distill

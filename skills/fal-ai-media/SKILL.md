@@ -3,6 +3,7 @@ name: fal-ai-media
 description: Tạo media hợp nhất qua fal.ai MCP — hình ảnh, video và âm thanh. Bao gồm text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B) và video-to-audio (ThinkSound). Dùng khi người dùng muốn tạo hình ảnh, video hoặc âm thanh bằng AI.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # fal.ai Media Generation

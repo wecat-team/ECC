@@ -3,6 +3,7 @@ name: perl-testing
 description: Các pattern kiểm thử Perl dùng Test2::V0, Test::More, prove runner, mocking, coverage với Devel::Cover và phương pháp TDD. Dùng khi viết test Perl bằng Test2::V0 hoặc Test::More, hoặc đo coverage.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern kiểm thử Perl

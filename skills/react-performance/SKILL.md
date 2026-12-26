@@ -3,6 +3,7 @@ name: react-performance
 description: Các pattern tối ưu hiệu năng cho React và Next.js, phỏng theo React Best Practices của Vercel Engineering (https://github.com/vercel-labs/agent-skills). Tổ chức hơn 70 rule thành 8 nhóm ưu tiên — waterfall, bundle size, server-side, client fetching, re-render, rendering, JS micro-perf, advanced. Dùng khi viết, review hoặc refactor code React/Next.js về mặt hiệu năng (performance).
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Hiệu năng React

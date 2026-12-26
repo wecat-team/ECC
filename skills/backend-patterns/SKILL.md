@@ -3,6 +3,7 @@ name: backend-patterns
 description: Các pattern kiến trúc backend, thiết kế API, tối ưu database và best practice phía server cho Node.js, Express và Next.js API route. Dùng khi xây dựng hoặc review Node.js, Express hoặc Next.js API route cùng phần truy cập dữ liệu của chúng.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các Pattern phát triển Backend

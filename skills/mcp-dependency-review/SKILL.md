@@ -3,6 +3,7 @@ name: mcp-dependency-review
 description: Review tĩnh cấu hình MCP để tìm các tham chiếu package có thể thay đổi (mutable) trước khi phê duyệt hoặc chạy CI, mà không thực thi các MCP server phát hiện được. Dùng khi review .mcp.json, cấu hình MCP của Cursor, VS Code, Claude, Windsurf hoặc cấu hình MCP khác trong phạm vi repo.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # MCP Dependency Review

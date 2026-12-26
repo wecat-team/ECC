@@ -3,6 +3,7 @@ name: documentation-lookup
 description: Dùng tài liệu thư viện và framework cập nhật qua Context7 MCP thay vì dữ liệu huấn luyện. Kích hoạt cho câu hỏi về setup, tham chiếu API, ví dụ code, hoặc khi người dùng nêu tên một framework (ví dụ React, Next.js, Prisma).
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Documentation Lookup (Context7)

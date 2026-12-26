@@ -1,5 +1,6 @@
 ---
 description: Phát hiện stack của một dự án và tạo kế hoạch onboarding ECC dạng dry-run dựa trên các install manifest và stack mapping của repo. Dùng để onboard ECC vào một dự án đích thông qua một kế hoạch dry-run có thể review; để khám phá tính năng chung và điều hướng hãy dùng skill ecc-guide hoặc command /ecc-guide.
+disable-model-invocation: true
 ---
 
 # /project-init

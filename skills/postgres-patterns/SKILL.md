@@ -3,6 +3,7 @@ name: postgres-patterns
 description: Các pattern cơ sở dữ liệu PostgreSQL cho tối ưu query, thiết kế schema, indexing và bảo mật. Dựa trên best practice của Supabase. Dùng khi thiết kế schema, index hoặc RLS policy cho PostgreSQL, hoặc khi một query quá chậm.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # PostgreSQL Patterns

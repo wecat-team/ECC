@@ -4,6 +4,7 @@ description: Agent harness Generator-Evaluator lấy cảm hứng từ GAN để
 metadata:
   origin: ECC-community
 tools: Read, Write, Edit, Bash, Grep, Glob, Task
+disable-model-invocation: true
 ---
 
 # GAN-Style Harness Skill

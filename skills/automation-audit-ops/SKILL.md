@@ -3,6 +3,7 @@ name: automation-audit-ops
 description: Workflow kiểm kê automation và audit trùng lặp dựa trên bằng chứng cho ECC. Dùng khi người dùng muốn biết job, hook, connector, MCP server hoặc wrapper nào đang chạy, bị hỏng, thừa hoặc còn thiếu trước khi sửa bất cứ thứ gì.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Automation Audit Ops

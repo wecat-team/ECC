@@ -1,6 +1,6 @@
 ---
 name: swift-reviewer
-description: Chuyên gia code review Swift, chuyên về protocol-oriented design, value semantics, quản lý bộ nhớ ARC, Swift Concurrency và các pattern idiomatic. Dùng cho mọi thay đổi code Swift. PHẢI được dùng cho các dự án Swift.
+description: Review code Swift. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

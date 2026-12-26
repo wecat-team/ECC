@@ -1,6 +1,7 @@
 ---
 name: swiftui-patterns
 description: Các pattern kiến trúc SwiftUI, quản lý state với @Observable, view composition, navigation, tối ưu hiệu năng và best practice UI hiện đại cho iOS/macOS. Dùng khi xây dựng hoặc review SwiftUI view, state @Observable, navigation hoặc hiệu năng render.
+disable-model-invocation: true
 ---
 
 # SwiftUI Patterns

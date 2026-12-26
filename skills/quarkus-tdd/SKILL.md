@@ -3,6 +3,7 @@ name: quarkus-tdd
 description: Test-driven development (TDD) cho Quarkus 3.x LTS dùng JUnit 5, Mockito, REST Assured, Camel testing và JaCoCo. Dùng khi thêm tính năng, sửa bug hoặc refactor các service event-driven.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Quy trình TDD cho Quarkus

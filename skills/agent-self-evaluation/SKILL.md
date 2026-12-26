@@ -2,6 +2,7 @@
 name: agent-self-evaluation
 description: Dùng sau khi hoàn thành bất kỳ tác vụ không tầm thường nào. Agent tự chấm output của mình trên 5 trục — accuracy, completeness, clarity, actionability, conciseness — kèm bằng chứng cụ thể cho từng tiêu chí. Tạo scorecard có cấu trúc thang 1-5 cùng các gợi ý cải thiện cụ thể.
 origin: ECC
+disable-model-invocation: true
 ---
 
 # Agent Self-Evaluation

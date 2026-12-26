@@ -3,6 +3,7 @@ name: django-patterns
 description: "Các pattern kiến trúc Django, thiết kế REST API với DRF, best practice ORM, caching, signals, middleware và ứng dụng Django chuẩn production. Dùng khi xây dựng hoặc review ứng dụng Django, DRF API, truy vấn ORM hoặc caching."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern phát triển Django

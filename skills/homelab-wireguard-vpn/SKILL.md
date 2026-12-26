@@ -3,6 +3,7 @@ name: homelab-wireguard-vpn
 description: Thiết lập VPN server WireGuard, cấu hình peer, sinh key, định tuyến split tunnel so với full tunnel, và truy cập từ xa vào mạng gia đình từ client di động và laptop. Dùng khi thiết lập WireGuard để truy cập từ xa vào mạng gia đình, hoặc khi cân nhắc giữa định tuyến split tunnel và full tunnel.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Homelab WireGuard VPN

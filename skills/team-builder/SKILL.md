@@ -3,6 +3,7 @@ name: team-builder
 description: Bộ chọn tương tác phát hiện các agent persona có sẵn qua lệnh claude agents và các glob markdown agents/, nhóm chúng theo lĩnh vực, cho người dùng chọn tối đa năm agent, giao chúng chạy song song trên một tác vụ, và tổng hợp các điểm đồng thuận và mâu thuẫn thành một báo cáo thống nhất. Dùng khi lập một đội agent, duyệt các agent persona có sẵn hoặc chạy nhiều agent chuyên gia song song.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Team Builder

@@ -1,6 +1,6 @@
 ---
 name: homelab-architect
-description: Thiết kế kế hoạch mạng gia đình và lab nhỏ dựa trên danh mục phần cứng, mục tiêu và trình độ kinh nghiệm của người vận hành, với các thay đổi theo giai đoạn an toàn và hướng dẫn rollback.
+description: Lập kế hoạch mạng gia đình và lab nhỏ. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep
 model: sonnet
 ---

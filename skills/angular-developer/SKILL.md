@@ -3,6 +3,7 @@ name: angular-developer
 description: Sinh code Angular và đưa ra hướng dẫn kiến trúc. Kích hoạt khi tạo project, component hoặc service, hoặc khi cần best practice về reactivity (signals, linkedSignal, resource), forms, dependency injection, routing, SSR, accessibility (ARIA), animations, styling (component styles, Tailwind CSS), testing, hoặc CLI tooling.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Hướng dẫn cho Angular Developer

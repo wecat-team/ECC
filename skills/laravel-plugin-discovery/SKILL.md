@@ -3,6 +3,7 @@ name: laravel-plugin-discovery
 description: "Khám phá và đánh giá các package Laravel qua LaraPlugins.io MCP. Dùng khi người dùng muốn tìm plugin, kiểm tra độ 'khỏe' của package (package health), hoặc đánh giá khả năng tương thích Laravel/PHP."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Khám phá Plugin Laravel

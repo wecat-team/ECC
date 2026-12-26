@@ -3,6 +3,7 @@ name: ai-regression-testing
 description: Chiến lược kiểm thử hồi quy (regression testing) cho phát triển có AI hỗ trợ. Test API ở chế độ sandbox không phụ thuộc database, workflow bug-check tự động, và các pattern bắt điểm mù của AI khi cùng một model vừa viết vừa review code. Dùng khi thêm regression coverage cho code do AI hỗ trợ, hoặc khi cùng một model vừa viết vừa review một thay đổi.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # AI Regression Testing

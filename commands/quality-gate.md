@@ -1,5 +1,6 @@
 ---
 description: Chạy quality gate formatter của ECC cho một file đơn lẻ và báo cáo các bước khắc phục.
+disable-model-invocation: true
 ---
 
 # Lệnh Quality Gate

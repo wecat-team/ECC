@@ -4,6 +4,7 @@ description: Điểm vào chuyên cho HIPAA dành cho công việc về quyền 
 metadata:
   version: "1.0.0"
   origin: ECC direct-port adaptation
+disable-model-invocation: true
 ---
 
 # HIPAA Compliance

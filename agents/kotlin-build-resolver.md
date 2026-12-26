@@ -1,6 +1,6 @@
 ---
 name: kotlin-build-resolver
-description: Chuyên gia xử lý lỗi build, biên dịch và dependency của Kotlin/Gradle. Sửa lỗi build, lỗi Kotlin compiler và vấn đề Gradle với thay đổi tối thiểu. Dùng khi build Kotlin thất bại.
+description: Sửa lỗi build Kotlin và Gradle. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

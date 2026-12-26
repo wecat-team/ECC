@@ -1,6 +1,6 @@
 ---
 name: pytorch-build-resolver
-description: Chuyên gia xử lý lỗi PyTorch runtime, CUDA và training. Sửa lỗi lệch shape của tensor, lỗi device, vấn đề gradient, vấn đề DataLoader và lỗi mixed precision với thay đổi tối thiểu. Dùng khi training hoặc inference PyTorch bị crash.
+description: Sửa lỗi PyTorch, CUDA và training. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

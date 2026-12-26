@@ -3,6 +3,7 @@ name: kotlin-testing
 description: "Các pattern testing Kotlin với Kotest, MockK, test coroutine, property-based testing và coverage bằng Kover. Tuân theo phương pháp TDD với các thực hành Kotlin idiomatic. Dùng khi viết test Kotlin với Kotest hoặc MockK, hoặc khi test coroutines và kiểm tra coverage."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern Testing Kotlin

@@ -1,6 +1,6 @@
 ---
 name: cpp-build-resolver
-description: Chuyên gia xử lý lỗi build C++, CMake và lỗi biên dịch. Sửa lỗi build, vấn đề linker và lỗi template với thay đổi tối thiểu. Dùng khi build C++ thất bại.
+description: Sửa lỗi build C++ và CMake. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

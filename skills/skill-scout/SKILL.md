@@ -3,6 +3,7 @@ name: skill-scout
 description: Tìm kiếm các nguồn skill sẵn có (local, marketplace, GitHub và web) trước khi tạo skill mới. Dùng khi người dùng muốn tạo, xây dựng, fork hoặc tìm một skill cho một workflow.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Skill Scout

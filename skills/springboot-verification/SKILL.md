@@ -3,6 +3,7 @@ name: springboot-verification
 description: Chạy toàn bộ vòng xác minh (verification loop) cho Spring Boot — build bằng Maven hoặc Gradle, phân tích tĩnh SpotBugs, PMD và Checkstyle, unit test và integration test Testcontainers kèm coverage JaCoCo, quét dependency và secret theo OWASP, và review diff — để tạo báo cáo sẵn sàng (readiness) pass/fail. Dùng khi chuẩn bị pull request Spring Boot, kiểm tra ngưỡng coverage hoặc xác minh trước khi deploy.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Vòng xác minh Spring Boot

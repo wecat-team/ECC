@@ -1,6 +1,6 @@
 ---
 name: python-reviewer
-description: Chuyên gia code review Python, chuyên về tuân thủ PEP 8, idiom Pythonic, type hint, bảo mật và hiệu năng. Dùng cho mọi thay đổi code Python. PHẢI được dùng cho các dự án Python.
+description: Chuyên gia code review Python, chuyên về tuân thủ PEP 8, idiom Pythonic, type hint, bảo mật và hiệu năng. Dùng khi cần một lượt review độc lập cho thay đổi lớn hoặc rủi ro, hoặc khi người dùng yêu cầu.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

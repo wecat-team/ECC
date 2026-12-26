@@ -3,6 +3,7 @@ name: swift-actor-persistence
 description: Lưu trữ dữ liệu thread-safe trong Swift bằng actor — cache trong bộ nhớ với storage dựa trên file, loại bỏ data race ngay từ thiết kế. Dùng khi lưu trữ dữ liệu trong Swift và cần thiết kế để loại bỏ vấn đề data race hoặc thread-safety.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Swift Actors for Thread-Safe Persistence

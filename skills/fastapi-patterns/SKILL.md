@@ -3,6 +3,7 @@ name: fastapi-patterns
 description: Best practice FastAPI gồm cấu trúc project, schema Pydantic v2, dependency injection, async handler, authentication, authorization, service layer có transaction, và testing với httpx và pytest. Dùng khi xây dựng hoặc review ứng dụng FastAPI — schema Pydantic, dependency, async handler, auth hoặc test.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Mẫu FastAPI (FastAPI Patterns)

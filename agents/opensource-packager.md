@@ -1,6 +1,6 @@
 ---
 name: opensource-packager
-description: Tạo bộ đóng gói open-source hoàn chỉnh cho một dự án đã được làm sạch. Sinh ra CLAUDE.md, setup.sh, README.md, LICENSE, CONTRIBUTING.md và các template issue GitHub. Giúp bất kỳ repo nào dùng được ngay với Claude Code. Giai đoạn thứ ba của skill opensource-pipeline.
+description: Đóng gói dự án open-source, bước 3 của opensource-pipeline. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: haiku
 ---

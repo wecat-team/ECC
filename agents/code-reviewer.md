@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: Chuyên gia code review. Chủ động review code về chất lượng, bảo mật và khả năng bảo trì. Dùng ngay sau khi viết hoặc sửa code. PHẢI được dùng cho mọi thay đổi code.
+description: Chuyên gia code review về chất lượng, bảo mật và khả năng bảo trì. Dùng khi cần một lượt review độc lập cho thay đổi lớn hoặc rủi ro, hoặc khi người dùng yêu cầu.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

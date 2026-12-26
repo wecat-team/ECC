@@ -3,6 +3,7 @@ name: i18n-sync
 description: "Dịch và đồng bộ các file locale JSON của ứng dụng dựa trên việc sử dụng source key, thuật ngữ của dự án và kiểm tra có trọng tâm. Dùng khi thêm key hoặc ngôn ngữ, cập nhật nội dung nguồn, hoặc review các bản dịch bị thiếu và lỗi thời."
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # i18n Sync

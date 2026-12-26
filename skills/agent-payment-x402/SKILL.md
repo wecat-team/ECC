@@ -3,6 +3,7 @@ name: agent-payment-x402
 description: Bổ sung khả năng thực thi thanh toán x402 cho AI agent với ngân sách theo từng tác vụ, kiểm soát chi tiêu và ví non-custodial. Hỗ trợ Base qua agentwallet-sdk, X Layer qua OKX Payments / OKX Agent Payments Protocol, và Solana cùng EVM đa mạng qua các package x402 upstream với cơ chế settlement dựa trên facilitator. Dùng khi một agent phải tự thanh toán cho thứ gì đó và cần ngân sách theo từng tác vụ, kiểm soát chi tiêu và ví non-custodial.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Agent Payment Execution (x402)

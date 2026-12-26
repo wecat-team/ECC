@@ -3,6 +3,7 @@ name: flox-environments
 description: Tạo môi trường phát triển tái lập được, đa nền tảng (macOS/Linux) với Flox, một trình quản lý môi trường khai báo dựa trên Nix. Dùng khi thiết lập toolchain cho dự án, cài dependency cấp hệ thống (compiler, database, native lib), cố định chính xác phiên bản package cho team, onboarding developer, chạy service local (PostgreSQL, Redis, Kafka), hoặc giải quyết vấn đề 'works on my machine' — bao gồm cả các setup agent/vibe-coding cần công cụ theo phạm vi dự án mà không cần sudo. Cũng dùng khi người dùng nhắc đến .flox/, manifest.toml, flox activate hoặc FloxHub.
 metadata:
   origin: Flox
+disable-model-invocation: true
 ---
 
 # Flox Environments

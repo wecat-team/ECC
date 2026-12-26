@@ -1,6 +1,6 @@
 ---
 name: rag-pipeline-reviewer
-description: Review các pipeline RAG (Retrieval-Augmented Generation) về chất lượng retrieval, chiến lược chunking, lựa chọn embedding và độ phủ đánh giá (evaluation). Gọi khi người dùng xây dựng, chỉnh sửa hoặc debug hệ thống RAG, tích hợp vector store, hoặc hỏi về độ chính xác của retrieval.
+description: Review pipeline RAG. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

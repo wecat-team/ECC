@@ -1,6 +1,6 @@
 ---
 name: code-simplifier
-description: Đơn giản hóa và tinh chỉnh code để rõ ràng, nhất quán và dễ bảo trì hơn trong khi giữ nguyên hành vi. Tập trung vào code vừa được sửa đổi trừ khi có chỉ dẫn khác.
+description: Đơn giản hóa code mà giữ nguyên hành vi. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 model: sonnet
 tools: Read, Write, Edit, Bash, Grep, Glob
 ---

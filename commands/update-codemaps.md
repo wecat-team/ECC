@@ -1,5 +1,6 @@
 ---
 description: Quét cấu trúc project và tạo codemap kiến trúc tiết kiệm token.
+disable-model-invocation: true
 ---
 
 # Update Codemaps

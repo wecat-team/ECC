@@ -3,6 +3,7 @@ name: product-lens
 description: Xác thực lý do (the why) trước khi build thông qua bốn chẩn đoán sản phẩm — chẩn đoán sản phẩm kiểu YC tạo ra PRODUCT-BRIEF.md kèm khuyến nghị go/no-go, founder review chấm điểm các tín hiệu product-market-fit, user journey audit đo time-to-value, và ICE feature prioritization. Dùng khi kiểm chứng hướng đi sản phẩm, chọn giữa các tính năng, kiểm tra lại trước khi launch, hoặc biến một ý tưởng mơ hồ thành product brief.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Product Lens — Nghĩ trước khi build

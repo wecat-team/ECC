@@ -3,6 +3,7 @@ name: deep-research
 description: Tạo báo cáo nghiên cứu có trích dẫn từ nhiều nguồn web bằng các MCP tool firecrawl và exa — lập các câu hỏi con, tìm kiếm và đọc sâu các nguồn, rồi tổng hợp kết quả kèm trích dẫn inline và mức độ tin cậy. Dùng khi người dùng yêu cầu nghiên cứu sâu một chủ đề, đào sâu hoặc điều tra, hoặc làm phân tích cạnh tranh, đánh giá công nghệ, ước tính quy mô thị trường hay due diligence về một công ty.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Deep Research

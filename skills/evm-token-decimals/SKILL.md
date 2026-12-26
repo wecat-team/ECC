@@ -4,6 +4,7 @@ description: Ngăn các bug lệch decimal âm thầm trên các chain EVM. Bao 
 metadata:
   version: "1.0.0"
   origin: ECC direct-port adaptation
+disable-model-invocation: true
 ---
 
 # EVM Token Decimals

@@ -1,5 +1,6 @@
 ---
 description: Sửa từng bước các lỗi build Go, warning của go vet và vấn đề linter. Gọi agent go-build-resolver để sửa tối thiểu, chính xác.
+disable-model-invocation: true
 ---
 
 # Go Build và Fix

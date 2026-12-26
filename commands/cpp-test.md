@@ -1,5 +1,6 @@
 ---
 description: Thực thi workflow TDD cho C++. Viết test GoogleTest trước, rồi mới triển khai. Xác minh coverage bằng gcov/lcov.
+disable-model-invocation: true
 ---
 
 # Lệnh TDD C++

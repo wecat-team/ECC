@@ -3,6 +3,7 @@ name: bengali-nlp
 description: Các pattern xử lý văn bản tiếng Bengali (Bangla) gồm chuẩn hóa Unicode (normalization), nhận diện chữ viết (script detection), tokenization, xử lý conjunct và các best practice NLP riêng cho Bangla trong ứng dụng AI.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các Pattern NLP cho tiếng Bengali (Bangla)

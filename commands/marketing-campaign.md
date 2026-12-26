@@ -1,6 +1,7 @@
 ---
 description: Lập kế hoạch và thực thi một chiến dịch marketing đầy đủ. Nhận product brief và trả về định vị (positioning), copy cho landing page, chuỗi email, bài đăng mạng xã hội, các biến thể quảng cáo, kịch bản video và lịch nội dung. Cũng có thể review copy hiện có về chất lượng chuyển đổi. Đây là điểm vào dạng slash command, ủy quyền cho marketing-agent; ưu tiên skill marketing-campaign cho cùng workflow end-to-end trong hội thoại.
 allowed-tools: ["Read", "Grep", "Glob", "WebSearch", "WebFetch", "Write"]
+disable-model-invocation: true
 ---
 
 # /marketing-campaign

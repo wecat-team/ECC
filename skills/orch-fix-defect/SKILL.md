@@ -3,6 +3,7 @@ name: orch-fix-defect
 description: Điều phối việc sửa một bug — tái hiện nó bằng một regression test thất bại, sửa đến khi xanh, review và commit có cổng kiểm soát — bằng cách ủy quyền từng giai đoạn cho agent ECC tương ứng. Dùng khi hành vi hiện có bị hỏng hoặc sai.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # orch-fix-defect

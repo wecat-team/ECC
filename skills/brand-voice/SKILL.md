@@ -3,6 +3,7 @@ name: brand-voice
 description: Xây dựng hồ sơ phong cách viết dựa trên nguồn thực tế từ bài đăng, tiểu luận, launch note, tài liệu hoặc copy trên site, rồi tái sử dụng hồ sơ đó cho các workflow nội dung, outreach và mạng xã hội. Dùng khi người dùng muốn giọng văn nhất quán mà không mắc các lối viết AI chung chung.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Brand Voice

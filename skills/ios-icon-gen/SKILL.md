@@ -3,6 +3,7 @@ name: ios-icon-gen
 description: Sinh icon ứng dụng iOS dưới dạng imageset PNG cho asset catalog của Xcode từ SF Symbols (5000+ icon gốc của Apple) hoặc Iconify API (275k+ icon open source từ 200+ bộ sưu tập). Dùng khi sinh icon, tạo asset icon, thêm icon vào asset catalog hoặc tìm icon cho dự án iOS.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # iOS Icon Generator

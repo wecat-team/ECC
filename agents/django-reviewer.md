@@ -1,6 +1,6 @@
 ---
 name: django-reviewer
-description: Chuyên gia review code Django về tính đúng đắn của ORM, pattern DRF, an toàn migration, cấu hình sai về bảo mật và thực hành Django cấp production. Dùng cho mọi thay đổi code Django. PHẢI được dùng cho các dự án Django.
+description: Review code Django. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

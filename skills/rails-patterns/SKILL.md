@@ -2,6 +2,7 @@
 name: rails-patterns
 description: Các pattern framework Ruby on Rails cho ứng dụng Rails 7.1+ và 8.x. Bao gồm quy ước thư mục (directory contract), skinny controller với service object, form object, query object, ActiveRecord idiomatic, background job, ViewComponent, Hotwire và Rails 8 Solid stack. Dùng khi xây dựng hoặc review ứng dụng Rails, controller, model, service, job hoặc view.
 origin: community
+disable-model-invocation: true
 ---
 
 # Rails Patterns

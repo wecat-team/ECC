@@ -1,5 +1,6 @@
 ---
 description: Code review Vue.js toàn diện về tính đúng đắn của Composition API, reactivity, pattern composable, bảo mật template, accessibility và hiệu năng đặc thù Vue. Gọi agent vue-reviewer (và typescript-reviewer song song với các thay đổi .vue/.ts).
+disable-model-invocation: true
 ---
 
 # Vue Code Review

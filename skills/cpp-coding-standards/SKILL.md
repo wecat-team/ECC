@@ -3,6 +3,7 @@ name: cpp-coding-standards
 description: Tiêu chuẩn coding C++ dựa trên C++ Core Guidelines (isocpp.github.io). Dùng khi viết, review hoặc refactor code C++ để thực thi các thực hành hiện đại, an toàn và idiomatic.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Tiêu chuẩn Coding C++ (C++ Core Guidelines)

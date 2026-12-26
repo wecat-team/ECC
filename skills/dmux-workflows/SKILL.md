@@ -3,6 +3,7 @@ name: dmux-workflows
 description: "Điều phối multi-agent bằng dmux (trình quản lý pane tmux cho AI agent). Các pattern cho workflow agent song song trên Claude Code, Codex, OpenCode và các harness khác. Dùng khi chạy nhiều phiên agent song song hoặc điều phối workflow phát triển multi-agent."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Workflow dmux

@@ -3,6 +3,7 @@ name: laravel-security
 description: Best practice bảo mật Laravel — authentication, authorization, an toàn Eloquent, CSRF, ngăn XSS, bảo mật API và cấu hình deploy an toàn. Dùng khi review auth, an toàn Eloquent, CSRF, XSS, bảo mật API hoặc cấu hình deploy của Laravel.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Laravel Security Best Practices

@@ -3,6 +3,7 @@ name: project-flow-ops
 description: Vận hành luồng thực thi trên GitHub và Linear bằng cách triage issue và pull request, liên kết công việc đang làm, và giữ GitHub làm bề mặt công khai trong khi Linear là lớp thực thi nội bộ. Dùng khi người dùng muốn kiểm soát backlog, triage PR hoặc điều phối GitHub-sang-Linear.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Project Flow Ops

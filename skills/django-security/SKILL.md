@@ -3,6 +3,7 @@ name: django-security
 description: Best practice bảo mật Django, authentication, authorization, chống CSRF, ngăn SQL injection, ngăn XSS và cấu hình deploy an toàn. Dùng khi review authentication, authorization, xử lý đầu vào hoặc thiết lập deploy của Django.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Django Security Best Practices

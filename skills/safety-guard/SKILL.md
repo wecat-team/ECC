@@ -3,6 +3,7 @@ name: safety-guard
 description: "Bảo vệ khỏi các thao tác phá hủy với ba chế độ: Careful chặn các lệnh nguy hiểm (rm -rf, git push --force, DROP TABLE) để xác nhận, Freeze khóa việc ghi vào một thư mục, và Guard kết hợp cả hai qua hook PreToolUse. Dùng khi làm việc trên hệ thống production, chạy agent tự trị, giới hạn việc chỉnh sửa trong một thư mục, hoặc trong quá trình migration, deploy và thay đổi dữ liệu."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Safety Guard — Prevent Destructive Operations

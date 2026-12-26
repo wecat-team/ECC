@@ -3,6 +3,7 @@ name: contract-first
 description: Điều phối công việc frontend/backend hoặc service-to-service thông qua một contract duy nhất có thẩm quyền và có thể kiểm tra bằng máy (OpenAPI, AsyncAPI, Protocol Buffers hoặc JSON Schema), với type phía consumer được generate và tích hợp được xác minh theo contract. Dùng khi công việc consumer và provider song song phải phát triển một API hoặc event schema mà không bị lệch field, lệch shape giữa mock/production, hoặc một bên âm thầm định nghĩa lại interface.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Cộng tác Contract-First

@@ -1,5 +1,6 @@
 ---
 description: Tải file session gần nhất từ ~/.claude/session-data/ và tiếp tục công việc với đầy đủ context từ chỗ session trước kết thúc.
+disable-model-invocation: true
 ---
 
 # Lệnh Resume Session

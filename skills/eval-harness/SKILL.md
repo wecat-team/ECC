@@ -4,6 +4,7 @@ description: "Framework eval-driven development (EDD) cho các phiên AI coding 
 metadata:
   origin: ECC
 tools: Read, Write, Edit, Bash, Grep, Glob
+disable-model-invocation: true
 ---
 
 # Skill Eval Harness

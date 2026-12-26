@@ -3,6 +3,7 @@ name: quarkus-security
 description: "Các pattern triển khai bảo mật Quarkus: xác thực JWT và OIDC, RBAC với @RolesAllowed và kiểm tra SecurityIdentity, Bean Validation và validator tùy chỉnh, query Panache tham số hóa, hash mật khẩu bằng BCrypt, CORS và security header, rate limiting, audit logging, secret qua Vault hoặc biến môi trường, và quét CVE của dependency. Dùng khi thêm authentication hoặc authorization, validate đầu vào, quản lý secret hoặc gia cố một ứng dụng Quarkus."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Quarkus Security Review

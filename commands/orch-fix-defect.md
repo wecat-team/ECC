@@ -1,5 +1,6 @@
 ---
 description: Điều phối việc sửa một bug — tái hiện nó bằng một regression test thất bại, sửa đến khi xanh, review, commit có cổng kiểm soát. Wrapper cho skill orch-fix-defect.
+disable-model-invocation: true
 ---
 
 # /orch-fix-defect

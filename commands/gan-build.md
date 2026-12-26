@@ -1,5 +1,6 @@
 ---
 description: Chạy vòng lặp build generator/evaluator cho các tác vụ triển khai với số vòng lặp giới hạn và chấm điểm.
+disable-model-invocation: true
 ---
 
 Parse các mục sau từ $ARGUMENTS:

@@ -3,6 +3,7 @@ name: react-patterns
 description: Các pattern React 18/19 gồm kỷ luật dùng hook, ranh giới server/client component, Suspense + error boundary, form action, data fetching, cây quyết định quản lý state và composition ưu tiên accessibility. Dùng khi viết hoặc review React component.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern React

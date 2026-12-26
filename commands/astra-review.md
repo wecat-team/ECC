@@ -2,6 +2,7 @@
 description: Gửi code do Claude viết cho GPT-6-Astra (ChatGPT, qua Codex CLI) để review độc lập giữa các nhà cung cấp (cross-provider), rồi sửa những gì nó tìm ra.
 argument-hint: "[--base <branch> | --commit <sha> | --files <paths> | --files-from-commit <sha>] [extra reviewer instructions]"
 model: opus
+disable-model-invocation: true
 ---
 
 # Astra Review

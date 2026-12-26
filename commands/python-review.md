@@ -1,5 +1,6 @@
 ---
 description: Code review Python toàn diện về tuân thủ PEP 8, type hint, bảo mật và các idiom Pythonic. Gọi agent python-reviewer.
+disable-model-invocation: true
 ---
 
 # Python Code Review

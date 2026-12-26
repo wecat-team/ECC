@@ -1,5 +1,6 @@
 ---
 description: Áp dụng quy trình TDD cho React. Viết test React Testing Library trước (tập trung vào hành vi, ưu tiên accessibility), sau đó triển khai component. Phát hiện Vitest hoặc Jest và xác minh mục tiêu coverage.
+disable-model-invocation: true
 ---
 
 # Lệnh React TDD

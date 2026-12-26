@@ -1,5 +1,6 @@
 ---
 description: Áp dụng quy trình TDD cho Kotlin. Viết test Kotest trước, rồi mới triển khai. Xác minh coverage 80%+ bằng Kover.
+disable-model-invocation: true
 ---
 
 # Lệnh Kotlin TDD

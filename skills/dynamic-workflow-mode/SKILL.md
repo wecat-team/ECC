@@ -3,6 +3,7 @@ name: dynamic-workflow-mode
 description: Thiết kế harness cục bộ theo tác vụ, eval gate và trích xuất skill tái sử dụng cho chế độ dynamic workflow của Claude và các agent harness thích ứng khác. Dùng khi xây dựng harness cục bộ theo tác vụ, thêm eval gate hoặc trích xuất một skill tái sử dụng từ công việc làm tùy hứng (ad-hoc).
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Dynamic Workflow Mode

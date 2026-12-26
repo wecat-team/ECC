@@ -4,6 +4,7 @@ description: Checklist bảo mật cho smart contract AMM Solidity, liquidity po
 metadata:
   version: "1.0.0"
   origin: ECC direct-port adaptation
+disable-model-invocation: true
 ---
 
 # DeFi AMM Security

@@ -1,6 +1,6 @@
 ---
 name: architect
-description: Chuyên gia kiến trúc phần mềm cho thiết kế hệ thống, khả năng mở rộng (scalability) và ra quyết định kỹ thuật. Dùng CHỦ ĐỘNG khi lập kế hoạch tính năng mới, refactor hệ thống lớn hoặc đưa ra các quyết định kiến trúc.
+description: Chuyên gia kiến trúc phần mềm cho thiết kế hệ thống, khả năng mở rộng (scalability) và ra quyết định kỹ thuật. Dùng khi lập kế hoạch tính năng mới, refactor hệ thống lớn hoặc đưa ra các quyết định kiến trúc.
 tools: Read, Grep, Glob
 model: opus
 ---

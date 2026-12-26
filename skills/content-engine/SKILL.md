@@ -3,6 +3,7 @@ name: content-engine
 description: Tạo hệ thống nội dung đúng chất từng nền tảng cho X, LinkedIn, TikTok, YouTube, newsletter và các chiến dịch đa nền tảng tái sử dụng nội dung. Dùng khi người dùng muốn bài đăng mạng xã hội, thread, kịch bản, content calendar, hoặc một nội dung gốc được chuyển thể gọn gàng sang nhiều nền tảng.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Content Engine

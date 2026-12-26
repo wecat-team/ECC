@@ -1,5 +1,6 @@
 ---
 description: Phân tích một dự án và sinh các lệnh dịch vụ PM2 cho các dịch vụ frontend, backend hoặc database được phát hiện.
+disable-model-invocation: true
 ---
 
 # PM2 Init

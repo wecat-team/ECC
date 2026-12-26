@@ -1,6 +1,7 @@
 ---
 name: foundation-models-on-device
 description: Framework Apple FoundationModels cho LLM chạy on-device — sinh văn bản, guided generation với @Generable, tool calling và snapshot streaming trên iOS 26+. Dùng khi thêm tính năng LLM on-device với Apple FoundationModels trên iOS 26+.
+disable-model-invocation: true
 ---
 
 # FoundationModels: On-Device LLM (iOS 26)

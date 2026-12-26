@@ -3,6 +3,7 @@ name: netmiko-ssh-automation
 description: Các pattern Python Netmiko an toàn cho thu thập chỉ đọc, SSH theo batch có giới hạn, parse bằng TextFSM, thay đổi config có bảo vệ, timeout và xử lý lỗi trong tự động hóa mạng. Dùng khi tự động hóa truy cập thiết bị mạng bằng Python Netmiko, dù là thu thập trạng thái hay đẩy thay đổi config có bảo vệ.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Netmiko SSH Automation

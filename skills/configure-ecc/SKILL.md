@@ -3,6 +3,7 @@ name: configure-ecc
 description: "Chạy wizard thiết lập ECC theo kiểu hội thoại ngay trong harness hiện tại: kiểm kê bản cài, thu thập scope (user/project/local) và hook mode (off/minimal/standard/strict) trong Claude Code, dùng vòng đời plugin gốc của Codex, hoặc cài bề mặt dự án vào ./.kimi-code, sau đó preview, apply và verify. Dùng khi cài đặt, cập nhật, cấu hình lại hoặc sửa chữa bản cài ECC, đổi hook profile, hoặc chuyển ECC giữa các install scope."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Configure ECC

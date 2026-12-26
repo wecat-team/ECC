@@ -3,6 +3,7 @@ name: redis-patterns
 description: Các pattern cấu trúc dữ liệu Redis, chiến lược caching, distributed lock, rate limiting, pub/sub và quản lý connection cho ứng dụng production. Dùng khi thêm caching, distributed lock, rate limiting hoặc pub/sub với Redis, hoặc khi cần review thiết kế key.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Redis Patterns

@@ -1,6 +1,6 @@
 ---
 name: react-build-resolver
-description: Chẩn đoán và sửa lỗi build React trên Vite, webpack, Next.js, CRA, Parcel, esbuild và Bun. Xử lý lỗi compile JSX/TSX, hydration mismatch, lỗi ranh giới server/client component, thiếu type và các vấn đề cấu hình riêng của bundler bằng thay đổi tối thiểu, chính xác. PHẢI được dùng khi build React thất bại.
+description: Sửa lỗi build React. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

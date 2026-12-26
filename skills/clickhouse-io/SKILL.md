@@ -3,6 +3,7 @@ name: clickhouse-io
 description: Các pattern cho cơ sở dữ liệu ClickHouse, tối ưu query, analytics và best practice về data engineering cho các workload phân tích hiệu năng cao. Dùng khi viết schema hoặc query ClickHouse, hoặc khi một analytical query quá chậm.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern Analytics với ClickHouse

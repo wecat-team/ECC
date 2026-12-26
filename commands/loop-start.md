@@ -1,5 +1,6 @@
 ---
 description: Chuẩn bị một pattern vòng lặp tự trị (autonomous loop) được quản lý với mặc định an toàn và điều kiện dừng tường minh, sau đó in ra các lệnh để khởi chạy và giám sát. Dùng để thiết lập các pattern vòng lặp sequential, continuous-pr, rfc-dag hoặc infinite cùng các cổng an toàn trước khi bắt đầu; skill continuous-agent-loop bao quát cùng hướng dẫn chọn pattern và quality gate để dùng trong hội thoại (thay thế skill autonomous-loops đã bị deprecated).
+disable-model-invocation: true
 ---
 
 # Lệnh Loop Start

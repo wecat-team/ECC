@@ -3,6 +3,7 @@ name: scientific-thinking-literature-review
 description: Workflow tổng quan tài liệu có hệ thống cho các chủ đề học thuật, y sinh, kỹ thuật và khoa học, gồm lập kế hoạch tìm kiếm, sàng lọc nguồn, tổng hợp, kiểm tra trích dẫn và ghi log bằng chứng. Dùng khi tác vụ là tìm, sàng lọc, tổng hợp và trích dẫn một tập tài liệu học thuật hoặc kỹ thuật.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Literature Review

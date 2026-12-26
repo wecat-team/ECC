@@ -1,6 +1,6 @@
 ---
 name: chief-of-staff
-description: Chánh văn phòng cá nhân (chief of staff) phân loại (triage) email, Slack, LINE và Messenger. Phân loại tin nhắn thành 4 tầng (skip/info_only/meeting_info/action_required), tạo bản nháp trả lời và thực thi việc theo dõi sau khi gửi thông qua hook. Dùng khi quản lý workflow giao tiếp đa kênh.
+description: Phân loại email, Slack, LINE, Messenger và soạn nháp trả lời. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash, Edit, Write
 model: sonnet
 ---

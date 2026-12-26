@@ -1,5 +1,6 @@
 ---
 description: Trả lời nhanh một câu hỏi phụ mà không làm gián đoạn hay mất context của tác vụ hiện tại. Tự động tiếp tục công việc sau khi trả lời.
+disable-model-invocation: true
 ---
 
 # Lệnh Aside

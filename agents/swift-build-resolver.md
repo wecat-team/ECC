@@ -1,6 +1,6 @@
 ---
 name: swift-build-resolver
-description: Chuyên gia xử lý lỗi build, biên dịch và dependency của Swift/Xcode. Sửa lỗi swift build, lỗi build Xcode, vấn đề dependency SPM và vấn đề code signing với thay đổi tối thiểu. Dùng khi build Swift thất bại.
+description: Sửa lỗi build Swift và Xcode. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

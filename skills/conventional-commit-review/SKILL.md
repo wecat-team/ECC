@@ -3,6 +3,7 @@ name: conventional-commit-review
 description: Review các thay đổi đã stage và soạn commit message tuân thủ Conventional Commits với type, scope và độ dài phù hợp. Dùng trước khi commit, hoặc khi người dùng yêu cầu viết, sửa hoặc review một commit message.
 metadata:
   origin: personal
+disable-model-invocation: true
 ---
 
 # Conventional Commit Review

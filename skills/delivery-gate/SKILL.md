@@ -4,6 +4,7 @@ description: "Stop hook chặn Claude kết thúc cho đến khi các kiểm tra
 metadata:
   version: 1.1.1
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Delivery Gate — Cổng chất lượng cơ học cho Claude Code

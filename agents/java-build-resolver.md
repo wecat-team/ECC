@@ -1,6 +1,6 @@
 ---
 name: java-build-resolver
-description: Chuyên gia xử lý lỗi build, biên dịch và dependency của Java/Maven/Gradle. Tự động phát hiện Spring Boot hoặc Quarkus và áp dụng bản sửa riêng theo framework. Sửa lỗi build, lỗi compiler Java và vấn đề Maven/Gradle với thay đổi tối thiểu. Dùng khi build Java thất bại.
+description: Sửa lỗi build Java, Maven và Gradle. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

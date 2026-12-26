@@ -2,6 +2,7 @@
 name: skill-host-compat
 description: Lint các skill ECC để đảm bảo frontmatter an toàn cho Codex/Cursor và các phần thay thế chỉ dành cho Claude trước khi mở PR cho skill.
 origin: ECC
+disable-model-invocation: true
 ---
 
 # Skill Host Compatibility

@@ -2,6 +2,7 @@
 name: skill-create
 description: Phân tích git history cục bộ để trích xuất các pattern code và tạo file SKILL.md. Phiên bản cục bộ của Skill Creator GitHub App. Dùng để tạo skill mới theo yêu cầu từ git history cục bộ; hãy kiểm tra skill skill-scout trước để tránh trùng lặp với skill đã có ở cục bộ, marketplace hoặc GitHub.
 allowed-tools: ["Bash", "Read", "Write", "Grep", "Glob"]
+disable-model-invocation: true
 ---
 
 # /skill-create - Tạo Skill cục bộ

@@ -1,6 +1,6 @@
 ---
 name: commit-reviewer
-description: Review một staged diff và soạn commit message tuân thủ Conventional Commits, khớp với chuẩn lịch sử thực tế của repo. Dùng trước khi commit, hoặc khi được yêu cầu viết hoặc kiểm tra commit message.
+description: Review staged diff và soạn commit message. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

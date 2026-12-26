@@ -1,6 +1,6 @@
 ---
 name: pr-test-analyzer
-description: Đánh giá chất lượng và mức độ đầy đủ của test coverage trong pull request, nhấn mạnh vào độ phủ hành vi (behavioral coverage) và việc ngăn bug thực sự.
+description: Đánh giá test trong pull request có đủ không. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 model: sonnet
 tools: Read, Grep, Glob, Bash
 ---

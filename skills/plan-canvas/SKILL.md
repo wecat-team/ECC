@@ -4,6 +4,7 @@ description: Mở plan và HTML artifact trong một canvas trên trình duyệt
 metadata:
   version: "1.0.0"
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Plan Canvas

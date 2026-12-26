@@ -1,5 +1,6 @@
 ---
 description: Quản lý lịch sử session của Claude Code, alias và metadata của session.
+disable-model-invocation: true
 ---
 
 # Lệnh Sessions

@@ -1,5 +1,6 @@
 ---
 description: "Trích xuất các pattern tái sử dụng từ phiên, tự đánh giá chất lượng trước khi lưu, và xác định vị trí lưu phù hợp (Global so với Project)."
+disable-model-invocation: true
 ---
 
 # /learn-eval - Trích xuất, Đánh giá, rồi Lưu

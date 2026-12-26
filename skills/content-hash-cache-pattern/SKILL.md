@@ -3,6 +3,7 @@ name: content-hash-cache-pattern
 description: Cache kết quả xử lý file tốn kém bằng content hash SHA-256 — không phụ thuộc đường dẫn, tự động vô hiệu hóa, có tách biệt service layer. Dùng khi việc xử lý file lặp lại bị chậm và kết quả cần được cache và vô hiệu hóa theo nội dung thay vì theo đường dẫn.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Content-Hash File Cache Pattern

@@ -4,6 +4,7 @@ description: Các pattern phát triển Hệ thống Hỗ trợ Quyết định 
 metadata:
   version: "1.0.0"
   origin: Health1 Super Speciality Hospitals — contributed by Dr. Keyur Patel
+disable-model-invocation: true
 ---
 
 # Healthcare CDSS Development Patterns

@@ -3,6 +3,7 @@ name: vite-patterns
 description: Các pattern cho build tool Vite gồm config, plugin, HMR, biến môi trường (env variables), thiết lập proxy, SSR, library mode, dependency pre-bundling và tối ưu build. Kích hoạt khi làm việc với vite.config.ts, plugin Vite hoặc các dự án dùng Vite.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern Vite

@@ -4,6 +4,7 @@ description: Ngăn bug hashing Ethereum trong JavaScript và TypeScript. sha3-25
 metadata:
   version: "1.0.0"
   origin: ECC direct-port adaptation
+disable-model-invocation: true
 ---
 
 # Node.js Keccak-256

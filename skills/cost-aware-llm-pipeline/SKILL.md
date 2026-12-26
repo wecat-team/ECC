@@ -3,6 +3,7 @@ name: cost-aware-llm-pipeline
 description: Các pattern tối ưu chi phí khi dùng LLM API — định tuyến model theo độ phức tạp tác vụ, theo dõi ngân sách, logic retry và prompt caching. Dùng khi cần giảm chi tiêu cho LLM, hoặc khi định tuyến tác vụ qua các tầng model và ngân sách.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Cost-Aware LLM Pipeline

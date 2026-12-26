@@ -1,5 +1,6 @@
 ---
 description: Đồng bộ nội dung epic issue, label và snapshot điều phối cục bộ từ GitHub.
+disable-model-invocation: true
 ---
 
 # /epic-sync

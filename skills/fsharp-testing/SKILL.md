@@ -3,6 +3,7 @@ name: fsharp-testing
 description: Pattern testing F# với xUnit, FsUnit, Unquote, property-based testing bằng FsCheck, integration test và best practice tổ chức test. Dùng khi viết test F# với xUnit, FsUnit, Unquote hoặc FsCheck.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern Testing F#

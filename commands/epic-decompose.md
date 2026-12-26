@@ -1,5 +1,6 @@
 ---
 description: Chia một epic thành các task con mà không tạo branch cho task.
+disable-model-invocation: true
 ---
 
 # /epic-decompose

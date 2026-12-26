@@ -1,6 +1,6 @@
 ---
 name: e2e-runner
-description: Chuyên gia kiểm thử end-to-end dùng Vercel Agent Browser (ưu tiên) với Playwright làm phương án dự phòng. Dùng CHỦ ĐỘNG để tạo, bảo trì và chạy E2E test. Quản lý các test journey, cách ly (quarantine) test flaky, upload artifact (screenshot, video, trace) và đảm bảo các luồng người dùng quan trọng hoạt động.
+description: Tạo và chạy E2E test bằng Agent Browser hoặc Playwright. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

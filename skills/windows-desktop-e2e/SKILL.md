@@ -3,6 +3,7 @@ name: windows-desktop-e2e
 description: E2E testing cho ứng dụng desktop native của Windows (WPF, WinForms, Win32/MFC, Qt) dùng pywinauto và Windows UI Automation. Dùng khi viết E2E test cho ứng dụng desktop native của Windows bằng pywinauto hoặc UI Automation.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # E2E Testing cho Windows Desktop

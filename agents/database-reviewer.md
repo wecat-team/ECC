@@ -1,6 +1,6 @@
 ---
 name: database-reviewer
-description: Chuyên gia cơ sở dữ liệu PostgreSQL cho tối ưu truy vấn, thiết kế schema, bảo mật và hiệu năng. Dùng CHỦ ĐỘNG khi viết SQL, tạo migration, thiết kế schema hoặc khắc phục sự cố hiệu năng database. Tích hợp best practice của Supabase.
+description: Chuyên gia cơ sở dữ liệu PostgreSQL cho tối ưu truy vấn, thiết kế schema, bảo mật và hiệu năng. Dùng khi viết SQL, tạo migration, thiết kế schema hoặc khắc phục sự cố hiệu năng database. Tích hợp best practice của Supabase.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

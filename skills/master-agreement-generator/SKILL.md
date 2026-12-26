@@ -1,6 +1,7 @@
 ---
 name: master-agreement-generator
 description: Sinh bản nháp để review cho các hợp đồng khung (master agreement) với đối tác từ một template cùng một JSON spec, với các điều khoản được chọn theo vai trò và workflow Schedule A giới hạn trong thẩm quyền thông báo của hợp đồng đã ký. Dùng khi cần soạn thảo có thể tái lập và chuẩn bị ký kết được review riêng.
+disable-model-invocation: true
 ---
 
 # Master Agreement Generator

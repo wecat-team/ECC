@@ -3,6 +3,7 @@ name: security-review
 description: Dùng skill này khi thêm authentication, xử lý đầu vào của người dùng, làm việc với secret, tạo API endpoint hoặc triển khai tính năng thanh toán/nhạy cảm. Cung cấp checklist và pattern bảo mật toàn diện.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Security Review Skill

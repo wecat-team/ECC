@@ -1,6 +1,6 @@
 ---
 name: planner
-description: Chuyên gia lập kế hoạch (planning) cho tính năng phức tạp và refactor. Dùng CHỦ ĐỘNG khi người dùng yêu cầu triển khai tính năng, thay đổi kiến trúc hoặc refactor phức tạp. Tự động kích hoạt cho các tác vụ lập kế hoạch.
+description: Lập kế hoạch cho tính năng lớn hoặc refactor. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob
 model: opus
 ---

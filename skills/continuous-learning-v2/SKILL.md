@@ -4,6 +4,7 @@ description: Hệ thống học dựa trên instinct, quan sát session qua hook
 metadata:
   version: 2.1.0
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Continuous Learning v2.1 - Kiến trúc dựa trên Instinct

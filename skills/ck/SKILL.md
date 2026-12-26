@@ -6,6 +6,7 @@ metadata:
   origin: community
 author: sreedhargs89
 repo: https://github.com/sreedhargs89/context-keeper
+disable-model-invocation: true
 ---
 
 # ck — Context Keeper

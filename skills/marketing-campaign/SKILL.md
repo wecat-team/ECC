@@ -3,6 +3,7 @@ name: marketing-campaign
 description: Lập kế hoạch và thực thi chiến dịch marketing từ đầu đến cuối. Bao gồm nghiên cứu đối tượng, định vị (positioning), xác định góc tiếp cận chiến dịch, copy cho landing page, chuỗi email, bài đăng mạng xã hội, ad copy, kịch bản video ngắn và content calendar. Dùng làm lớp điều phối cho các đợt ra mắt sản phẩm đa kênh. Dùng khi lập kế hoạch hoặc thực thi một đợt ra mắt sản phẩm đa kênh, hoặc khi viết copy cho landing page, email, mạng xã hội hay quảng cáo.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Marketing Campaign

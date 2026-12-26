@@ -3,6 +3,7 @@ name: google-workspace-ops
 description: Làm việc trên Google Drive, Docs, Sheets và Slides như một bề mặt workflow thống nhất cho kế hoạch, tracker, deck và tài liệu chia sẻ. Dùng khi người dùng cần tìm, tóm tắt, chỉnh sửa, di chuyển hoặc dọn dẹp tài nguyên Google Workspace mà không phải xuống mức gọi tool thô.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Google Workspace Ops

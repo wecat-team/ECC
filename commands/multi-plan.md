@@ -1,5 +1,6 @@
 ---
 description: Tạo kế hoạch triển khai đa model (Codex + Antigravity) mà không sửa code production. Yêu cầu runtime ccg-workflow bên ngoài, không nằm trong bản cài ECC cơ bản (xem Điều kiện tiên quyết bên dưới). Dùng khi người dùng tường minh muốn có bản nháp kế hoạch từ hai model; với kế hoạch đơn model không cần runtime bổ sung hãy dùng /plan.
+disable-model-invocation: true
 ---
 
 # Plan - Lập kế hoạch cộng tác đa model

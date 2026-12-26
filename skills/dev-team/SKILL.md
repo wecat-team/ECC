@@ -4,6 +4,7 @@ description: "Mô phỏng một phiên làm việc của dev team cộng tác, t
 metadata:
   origin: community
   inspired-by: bmad-method (party mode)
+disable-model-invocation: true
 ---
 
 # Dev Team

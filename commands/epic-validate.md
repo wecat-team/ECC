@@ -1,5 +1,6 @@
 ---
 description: Validate mức độ sẵn sàng của epic, dependency và chính sách điều phối.
+disable-model-invocation: true
 ---
 
 # /epic-validate

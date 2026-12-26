@@ -3,6 +3,7 @@ name: error-handling
 description: "Các pattern xử lý lỗi (error handling) vững chắc cho TypeScript, Python và Go. Bao gồm typed error, error boundary, retry, circuit breaker và thông báo lỗi hướng tới người dùng. Dùng khi thiết kế error type, retry, circuit breaker hoặc thông báo lỗi cho người dùng trong TypeScript, Python hoặc Go."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern xử lý lỗi

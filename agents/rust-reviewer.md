@@ -1,6 +1,6 @@
 ---
 name: rust-reviewer
-description: Chuyên gia code review Rust, chuyên về ownership, lifetime, xử lý lỗi, việc dùng unsafe và các pattern idiomatic. Dùng cho mọi thay đổi code Rust. PHẢI được dùng cho các dự án Rust.
+description: Review code Rust. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

@@ -3,6 +3,7 @@ name: team-agent-orchestration
 description: "Chạy điều phối theo nhóm cho các đội agent: work item có người sở hữu và phạm vi, trạng thái Kanban của agent, cô lập branch, khả năng quan sát qua control pane và merge gate. Dùng khi điều phối nhiều agent song song trên các branch hoặc worktree — fan-out đa agent, Kanban cho agent, điều phối đội, hoặc merge đầu ra của các agent thành một sản phẩm."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Team Agent Orchestration

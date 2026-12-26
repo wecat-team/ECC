@@ -3,6 +3,7 @@ name: perl-patterns
 description: Các idiom, best practice và quy ước Perl 5.36+ hiện đại để xây dựng ứng dụng Perl vững chắc, dễ bảo trì. Dùng khi viết hoặc review code Perl 5.36+ hiện đại.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern phát triển Perl hiện đại

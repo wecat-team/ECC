@@ -2,6 +2,7 @@
 name: skill-health
 description: Hiển thị dashboard sức khỏe danh mục skill kèm biểu đồ và phân tích. Dùng cho dashboard định lượng về mức sử dụng/tỷ lệ thành công; với audit định tính về tuân thủ hoặc chất lượng hãy dùng skill skill-stocktake.
 command: true
+disable-model-invocation: true
 ---
 
 # Dashboard sức khỏe Skill

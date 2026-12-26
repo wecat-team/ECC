@@ -3,6 +3,7 @@ name: network-bgp-diagnostics
 description: Các pattern troubleshooting BGP chỉ chẩn đoán cho trạng thái neighbor, trao đổi route, prefix policy, kiểm tra AS path và thu thập bằng chứng an toàn. Dùng khi một BGP neighbor bị down, thiếu route, hoặc cần kiểm tra prefix policy và AS path.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Network BGP Diagnostics

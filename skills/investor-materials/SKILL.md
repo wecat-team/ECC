@@ -3,6 +3,7 @@ name: investor-materials
 description: Tạo và cập nhật pitch deck, one-pager, memo nhà đầu tư, hồ sơ ứng tuyển accelerator, mô hình tài chính và tài liệu gọi vốn. Dùng khi người dùng cần tài liệu dành cho nhà đầu tư, dự phóng, bảng sử dụng vốn, kế hoạch cột mốc, hoặc tài liệu phải nhất quán với nhau trên nhiều tài sản gọi vốn.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Investor Materials

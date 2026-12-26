@@ -3,6 +3,7 @@ name: orch-change-feature
 description: Điều phối việc thay đổi một tính năng hiện có, đang hoạt động sang hành vi mong muốn mới — cập nhật test theo spec mới, sửa phần triển khai cho khớp, review và commit có cổng kiểm soát. Dùng khi hành vi không bị hỏng nhưng cần khác đi.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # orch-change-feature

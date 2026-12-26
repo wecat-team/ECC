@@ -3,6 +3,7 @@ name: agent-runtime-gateway-smoke-test
 description: Xác minh một agent API local, một gateway tunnel tạm thời và callback từ sandbox từ xa bằng một tác vụ không dùng tool, sau đó khôi phục kết nối app ban đầu.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Agent Runtime Gateway Smoke Test

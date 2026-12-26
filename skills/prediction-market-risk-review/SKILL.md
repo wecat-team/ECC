@@ -3,6 +3,7 @@ name: prediction-market-risk-review
 description: Review các workflow prediction market, basket, oracle và trading agent về rủi ro tuân thủ, an toàn, chất lượng dữ liệu, quyền riêng tư và thực thi. Dùng trước khi bất kỳ workflow nào xử lý xác thực sàn giao dịch, dữ liệu danh mục của người dùng, API key hoặc lập kế hoạch giao dịch.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Prediction Market Risk Review

@@ -3,6 +3,7 @@ name: ui-to-vue
 description: Dùng khi người dùng có ảnh chụp màn hình UI hoặc file design export cần chuyển đổi hàng loạt (batch) thành các component Vue 3, đặc biệt với Vant, Element Plus hoặc Ant Design Vue.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # UI To Vue

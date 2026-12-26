@@ -3,6 +3,7 @@ name: github-ops
 description: Vận hành, tự động hóa và quản lý repository GitHub. Triage issue, quản lý PR, vận hành CI/CD, quản lý release và giám sát bảo mật bằng gh CLI. Dùng khi người dùng muốn quản lý issue, PR, trạng thái CI, release, contributor, mục stale trên GitHub, hoặc bất kỳ tác vụ vận hành GitHub nào vượt ra ngoài các lệnh git đơn giản.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # GitHub Operations

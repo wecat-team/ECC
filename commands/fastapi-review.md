@@ -1,5 +1,6 @@
 ---
 description: Review một ứng dụng FastAPI về kiến trúc, tính đúng đắn của async, dependency injection, Pydantic schema, bảo mật, hiệu năng và khả năng kiểm thử.
+disable-model-invocation: true
 ---
 
 # FastAPI Review

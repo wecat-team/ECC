@@ -3,6 +3,7 @@ name: remotion-video-creation
 description: Best practice cho Remotion - tạo video bằng React. 29 quy tắc chuyên biệt bao quát 3D, animation, audio, caption, chart, transition và nhiều hơn nữa. Dùng khi xây dựng video trong React với Remotion — animation, audio, caption, chart hoặc transition.
 metadata:
   tags: remotion, video, react, animation, composition, three.js, lottie
+disable-model-invocation: true
 ---
 
 ## When to use

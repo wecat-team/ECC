@@ -3,6 +3,7 @@ name: deepseek-harness-setup
 description: "Cài đặt và vận hành Everything Claude Code (ECC) trên DeepSeek Harness (DSH): các skill root gốc (~/.dsh/skills, .agents/skills), cầu nối @deepseek-ai/dsh-hooks-claude-code cho command hook, gắn patch bằng bare-insert, cách dùng generator, giới hạn hỗ trợ event và quy trình cập nhật. Dùng khi thiết lập ECC trên DeepSeek Harness, nối ECC hook vào profile DSH, hoặc debug vì sao ECC skill hay hook không xuất hiện trong phiên DSH."
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Thiết lập DeepSeek Harness

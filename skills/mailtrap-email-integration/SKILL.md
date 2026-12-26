@@ -2,6 +2,7 @@
 name: mailtrap-email-integration
 description: Hướng dẫn agent tích hợp gửi email giao dịch (transactional email) qua Email API của Mailtrap, gồm test trong sandbox, xác minh domain và xác thực API. Dùng khi triển khai tính năng gửi email, debug sự cố gửi thư hoặc thiết lập test email an toàn cho môi trường dev/staging.
 origin: ECC
+disable-model-invocation: true
 ---
 
 # Mailtrap Email Integration

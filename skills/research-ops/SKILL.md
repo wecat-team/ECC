@@ -3,6 +3,7 @@ name: research-ops
 description: Workflow nghiên cứu hiện trạng ưu tiên bằng chứng cho ECC. Dùng khi người dùng muốn có dữ kiện mới, so sánh, làm giàu dữ liệu (enrichment) hoặc một đề xuất dựa trên bằng chứng công khai hiện tại và mọi context cục bộ được cung cấp.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Research Ops

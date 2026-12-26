@@ -2,6 +2,7 @@
 name: instinct-export
 description: Export các instinct từ phạm vi project/global ra một file
 command: /instinct-export
+disable-model-invocation: true
 ---
 
 # Lệnh Instinct Export

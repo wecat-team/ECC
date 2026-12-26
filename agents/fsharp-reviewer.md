@@ -1,6 +1,6 @@
 ---
 name: fsharp-reviewer
-description: Chuyên gia review code F# về idiom hàm (functional), an toàn kiểu (type safety), pattern matching, computation expression và hiệu năng. Dùng cho mọi thay đổi code F#. PHẢI được dùng cho các dự án F#.
+description: Review code F#. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

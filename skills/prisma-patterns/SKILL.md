@@ -3,6 +3,7 @@ name: prisma-patterns
 description: Các pattern Prisma ORM cho backend TypeScript — thiết kế schema, tối ưu query, transaction, phân trang, và các cái bẫy quan trọng như updateMany trả về count thay vì records, timeout của $transaction, migrate dev reset DB, @updatedAt bị bỏ qua khi bulk write, và cạn kiệt connection trên serverless. Dùng khi viết Prisma schema hoặc query, hoặc khi debug transaction, migration hoặc giới hạn connection trên serverless.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Prisma Patterns

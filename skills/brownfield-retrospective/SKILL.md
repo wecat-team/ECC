@@ -3,6 +3,7 @@ name: brownfield-retrospective
 description: Chạy quy trình kỹ thuật của ECC theo hướng hồi tố (retroactively) trên một phần (slice) của dự án đã có. Audit trạng thái hiện tại, dựng lại các quyết định trong quá khứ, tạo gap register bốn trục (tư duy, thực hành coding, tính năng còn thiếu, lựa chọn công nghệ), rồi thực thi các bản sửa tiến về phía trước qua pipeline plan-TDD-review. Dùng khi áp dụng ECC giữa chừng dự án, tiếp quản một codebase thừa kế, hoặc khi hỏi điều gì đã bị bỏ sót và điều gì lẽ ra đã được xây dựng khác đi ngay từ ngày đầu.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Brownfield Retrospective

@@ -3,6 +3,7 @@ name: config-gc
 description: Garbage collection cho cấu hình Claude Code của bạn. Định kỳ quét ~/.claude (skill, memory, hook, permission, MCP server, cache) để tìm các mục thừa, lỗi thời, mồ côi hoặc ít giá trị, rồi hướng dẫn người dùng dọn dẹp theo kiểu xác nhận từng mục trước khi xóa. Dùng khi người dùng nói "clean up my config", "config GC", "too many skills", "audit my setup", "my .claude is bloated", hoặc yêu cầu review config định kỳ.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Config GC — Garbage Collection cho các thiết lập Claude Code

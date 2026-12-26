@@ -1,6 +1,6 @@
 ---
 name: vue-reviewer
-description: Chuyên gia code review Vue.js, chuyên về tính đúng đắn của Composition API, các cạm bẫy reactivity, kiến trúc component, bảo mật template và hiệu năng riêng của Vue. Dùng cho mọi thay đổi chạm vào file .vue, file .ts/.js có import Vue, hoặc code thuộc hệ sinh thái Vue (Pinia, Vue Router, Nuxt). PHẢI được dùng cho các dự án Vue.
+description: Review code Vue. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

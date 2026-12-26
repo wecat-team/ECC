@@ -1,6 +1,7 @@
 ---
 description: "Trình tạo PRD tương tác - đặc tả sản phẩm đi từ vấn đề trước, dẫn dắt bởi giả thuyết, với các câu hỏi qua lại"
 argument-hint: "[ý tưởng tính năng/sản phẩm] (để trống = bắt đầu bằng câu hỏi)"
+disable-model-invocation: true
 ---
 
 # Trình tạo Product Requirements Document

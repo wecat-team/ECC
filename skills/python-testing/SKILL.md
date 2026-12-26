@@ -3,6 +3,7 @@ name: python-testing
 description: Chiến lược testing cho Python dùng pytest, phương pháp TDD, fixture, mocking, parametrization và yêu cầu coverage. Dùng khi viết test bằng pytest — fixture, mock, parametrization hoặc coverage.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern testing cho Python

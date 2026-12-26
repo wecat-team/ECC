@@ -1,5 +1,6 @@
 ---
 description: Sửa lỗi build Gradle cho các dự án Android và KMP
+disable-model-invocation: true
 ---
 
 # Gradle Build Fix

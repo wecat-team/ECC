@@ -1,5 +1,6 @@
 ---
 description: Điều phối việc thay đổi một tính năng đang hoạt động sang hành vi mong muốn mới — cập nhật test theo spec mới, đổi phần triển khai, review, commit có cổng kiểm soát. Wrapper cho skill orch-change-feature.
+disable-model-invocation: true
 ---
 
 # /orch-change-feature

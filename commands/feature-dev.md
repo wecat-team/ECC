@@ -1,5 +1,6 @@
 ---
 description: Phát triển tính năng có hướng dẫn, tập trung vào việc hiểu codebase và kiến trúc
+disable-model-invocation: true
 ---
 
 Một workflow phát triển tính năng có cấu trúc, nhấn mạnh việc hiểu code hiện có trước khi viết code mới.

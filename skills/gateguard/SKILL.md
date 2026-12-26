@@ -3,6 +3,7 @@ name: gateguard
 description: Cổng PreToolUse buộc đưa ra dữ kiện, từ chối lần thử Edit/Write/Bash đầu tiên (kể cả MultiEdit và NotebookEdit) cho đến khi agent trình bày dữ kiện cụ thể (importer, data schema, nguyên văn chỉ dẫn của người dùng), rồi cho phép thử lại; đã A/B test với mức +2.25 điểm chất lượng. Dùng khi bật hoặc cấu hình hook GateGuard, miễn trừ đường dẫn qua env var, hoặc xử lý các lần từ chối ở lần chạm đầu tiên.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # GateGuard — Fact-Forcing Pre-Action Gate

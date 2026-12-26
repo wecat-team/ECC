@@ -3,6 +3,7 @@ name: rust-testing
 description: "Các pattern kiểm thử Rust gồm unit test, integration test, async testing, property-based testing, mocking và coverage. Tuân theo phương pháp TDD. Dùng khi viết test Rust — unit, integration, async, property-based hoặc coverage."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern kiểm thử Rust

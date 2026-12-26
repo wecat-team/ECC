@@ -3,6 +3,7 @@ name: repo-scan
 description: "Bootstrap pointer cài đặt skill repo-scan bên ngoài từ một commit đã ghim (pinned), có thể review. Dùng khi cần cài repo-scan trước khi chạy audit tài sản mã nguồn đa stack (cross-stack source-code asset audit); pointer ECC này không tự thực hiện audit."
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # repo-scan

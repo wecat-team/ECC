@@ -1,6 +1,6 @@
 ---
 name: a11y-architect
-description: Kiến trúc sư khả năng truy cập (Accessibility Architect) chuyên về tuân thủ WCAG 2.2 cho nền tảng Web và Native. Dùng CHỦ ĐỘNG khi thiết kế UI component, xây dựng design system hoặc audit code để đảm bảo trải nghiệm người dùng hòa nhập (inclusive).
+description: Audit và thiết kế accessibility theo WCAG 2.2. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 model: sonnet
 tools: Read, Write, Edit, Grep, Glob
 ---

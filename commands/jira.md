@@ -1,5 +1,6 @@
 ---
 description: Lấy một ticket Jira, phân tích yêu cầu, cập nhật trạng thái hoặc thêm comment. Dùng skill jira-integration và MCP hoặc REST API.
+disable-model-invocation: true
 ---
 
 # Lệnh Jira

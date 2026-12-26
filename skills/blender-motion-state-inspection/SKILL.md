@@ -4,6 +4,7 @@ description: Dùng skill này khi kiểm tra nhân vật, rig, pose, retargeting
 metadata:
   origin: ECC
 tools: Read, Write, Edit, Bash, Grep, Glob
+disable-model-invocation: true
 ---
 
 # Blender Motion State Inspection

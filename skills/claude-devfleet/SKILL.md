@@ -3,6 +3,7 @@ name: claude-devfleet
 description: Điều phối các tác vụ coding multi-agent qua Claude DevFleet — lập kế hoạch dự án, dispatch các agent song song trong các worktree cô lập, theo dõi tiến độ và đọc báo cáo có cấu trúc. Dùng khi dispatch các coding agent song song trên các worktree cô lập và theo dõi báo cáo của chúng.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Claude DevFleet Multi-Agent Orchestration

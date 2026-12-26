@@ -3,6 +3,7 @@ name: codehealth-mcp
 description: Code Health cấu trúc theo thời gian thực qua CodeScene MCP — review trước khi sửa, kiểm tra độ chênh điểm (score delta) sau khi thay đổi, chặn (gate) commit và PR. Dùng khi review chất lượng code, refactor, kiểm tra xem các thay đổi do AI có làm giảm chất lượng một file hay không, hoặc trước commit/PR.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Code Health MCP (CodeScene)

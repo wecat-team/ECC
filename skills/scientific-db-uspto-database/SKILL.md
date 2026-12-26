@@ -3,6 +3,7 @@ name: scientific-db-uspto-database
 description: Workflow dữ liệu bằng sáng chế và nhãn hiệu USPTO để tra cứu hồ sơ chính thức, query PatentSearch, kiểm tra TSDR, dữ liệu chuyển nhượng và log nghiên cứu sở hữu trí tuệ có thể tái lập. Dùng khi tác vụ cần hồ sơ bằng sáng chế hoặc nhãn hiệu chính thức của Hoa Kỳ từ các hệ thống USPTO.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # USPTO Database

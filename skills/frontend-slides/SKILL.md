@@ -3,6 +3,7 @@ name: frontend-slides
 description: Tạo bài thuyết trình HTML ấn tượng, giàu animation từ đầu hoặc bằng cách chuyển đổi file PowerPoint. Dùng khi người dùng muốn xây dựng presentation, chuyển PPT/PPTX sang web, hoặc tạo slide cho bài talk/pitch. Giúp người không phải designer khám phá phong cách thẩm mỹ của mình qua khám phá trực quan thay vì các lựa chọn trừu tượng.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Frontend Slides

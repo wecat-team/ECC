@@ -3,6 +3,7 @@ name: taste-application
 description: Tạo video mới theo một style pack đã chắt lọc và dựng thành một sản phẩm hoàn chỉnh - lên kế hoạch các cảnh quay dựa trên nhịp cắt của video tham chiếu, sinh trên fal, chỉnh màu bằng LUT đã đo của pack, cắt theo nhịp đã đo, đan xen footage có sẵn, ghép các overlay plate, tạo 3D prop và xác minh kết quả bằng số liệu. Dùng khi người dùng muốn làm video theo một style đã nắm bắt, bổ sung cho footage có sẵn, hoặc ghép các clip được sinh ra thành một bản edit thực sự.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Taste Application

@@ -1,6 +1,6 @@
 ---
 name: performance-optimizer
-description: Chuyên gia phân tích và tối ưu hiệu năng. Dùng CHỦ ĐỘNG để xác định bottleneck, tối ưu code chậm, giảm kích thước bundle và cải thiện hiệu năng runtime. Profiling, memory leak, tối ưu render và cải thiện thuật toán.
+description: Tìm và sửa điểm nghẽn hiệu năng. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

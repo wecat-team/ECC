@@ -3,6 +3,7 @@ name: rust-patterns
 description: Các pattern Rust idiomatic, ownership, xử lý lỗi, trait, concurrency và best practice để xây dựng ứng dụng an toàn, hiệu năng cao. Dùng khi viết hoặc review code Rust và có vấn đề về ownership, xử lý lỗi, trait hoặc concurrency.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern phát triển Rust

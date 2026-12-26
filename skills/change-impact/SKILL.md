@@ -1,6 +1,7 @@
 ---
 name: change-impact
 description: Phân tích tác động dựa trên bằng chứng trước khi thay đổi code, dữ liệu, interface hoặc tài liệu quản trị, rồi so sánh tác động dự kiến với diff thực tế sau khi triển khai. Bao gồm call path, dữ liệu và schema, API contract, test, tài liệu, ADR, deploy, migration và rollback. Dùng cho các thay đổi xuyên module hoặc rủi ro cao, database migration, authentication, public interface, câu hỏi về phạm vi ảnh hưởng (blast radius), kiểm tra trước khi thay đổi và đối chiếu sau khi triển khai.
+disable-model-invocation: true
 ---
 
 # Change Impact Analysis

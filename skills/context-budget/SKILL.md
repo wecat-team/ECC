@@ -3,6 +3,7 @@ name: context-budget
 description: Định tuyến các kiểm tra context trực tiếp tới bộ đo gốc của Codex hoặc Claude Code mà không quét file, và chỉ thực hiện audit tĩnh các component có giới hạn khi được yêu cầu rõ ràng. Dùng cho các yêu cầu context-budget về dung lượng còn lại hoặc chi phí context của các thành phần đã cài.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Context Budget

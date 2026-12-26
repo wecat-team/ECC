@@ -1,5 +1,6 @@
 ---
 description: Chạy test Flutter/Dart, báo cáo lỗi và sửa dần các vấn đề của test. Bao gồm unit, widget, golden và integration test.
+disable-model-invocation: true
 ---
 
 # Flutter Test

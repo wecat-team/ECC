@@ -128,6 +128,25 @@ comment catalog ở đầu `AGENTS.md` và trong câu tiếng Việt ngay phía 
 
 Cuối cùng chạy lệnh `--update` ở phần "Cập nhật trên các máy" trên từng máy.
 
+## Nhánh `vi-lean`: ít skill hơn trong danh sách của Claude Code
+
+Bản này giữ nguyên nội dung của `vi`, chỉ đổi thứ Claude Code nhìn thấy:
+
+- Claude chỉ thấy và tự dùng các skill, lệnh trong `keepSkills` và `keepCommands` của `config/wecat-lean.json`.
+  Mục còn lại có `disable-model-invocation: true`: vẫn gõ `/ecc:<tên>` được, nhưng Claude không tự gọi.
+- Skill `ecc-guide` đề xuất mục đang ẩn hợp với việc đang làm, dựa trên `skills/ecc-guide/references/muc-luc.md`.
+- 71 agent vẫn gọi được. Agent ít dùng có mô tả ngắn, và không còn câu ép "PHẢI dùng".
+
+Muốn giữ thêm hoặc ẩn bớt thì sửa `config/wecat-lean.json`, rồi chạy:
+
+```bash
+node scripts/wecat-lean.js
+node tests/scripts/wecat-lean.test.js
+```
+
+Sau khi merge `vi` vào `vi-lean` cũng chạy hai lệnh trên. Skill và lệnh mới của upstream bị ẩn cho tới khi
+được thêm vào danh sách giữ, và hiện ở mục "Chưa xếp chủ đề" trong mục lục.
+
 ## Lưu ý
 
 Một số test trong `tests/` so khớp nguyên văn câu tiếng Anh trong skill/agent nên sẽ fail trên branch `vi`.

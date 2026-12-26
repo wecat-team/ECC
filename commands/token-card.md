@@ -1,6 +1,7 @@
 ---
 description: Render một thẻ thống kê token-usage từ log session của agent cục bộ và commit vào repo. Gọi skill token-card.
 argument-hint: "[--out PATH] [--theme auto|light|dark] [--dry-run]"
+disable-model-invocation: true
 ---
 
 # Token Card

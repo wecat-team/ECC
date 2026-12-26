@@ -3,6 +3,7 @@ name: springboot-tdd
 description: Phát triển hướng kiểm thử (TDD) cho Spring Boot với JUnit 5, Mockito, MockMvc, Testcontainers và JaCoCo. Dùng khi thêm tính năng, sửa bug hoặc refactor.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Workflow TDD cho Spring Boot

@@ -1,5 +1,6 @@
 ---
 description: Đề xuất tầng model tốt nhất cho tác vụ hiện tại dựa trên độ phức tạp, rủi ro và ngân sách.
+disable-model-invocation: true
 ---
 
 # Lệnh Model Route

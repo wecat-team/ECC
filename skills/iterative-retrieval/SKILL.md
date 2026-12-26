@@ -3,6 +3,7 @@ name: iterative-retrieval
 description: "Pattern tinh chỉnh dần việc truy xuất context (context retrieval) để giải quyết vấn đề context của subagent. Dùng khi một subagent thiếu context cần thiết và việc truy xuất phải được tinh chỉnh qua nhiều lượt."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern Iterative Retrieval

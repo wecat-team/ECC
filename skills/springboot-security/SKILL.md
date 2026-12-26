@@ -3,6 +3,7 @@ name: springboot-security
 description: Best practice Spring Security cho authn/authz, validation, CSRF, secret, header, rate limiting và bảo mật dependency trong các service Java Spring Boot. Dùng khi review authn/authz, validation, CSRF, secret, header hoặc rate limiting của Spring Security.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Spring Boot Security Review

@@ -1,5 +1,6 @@
 ---
 description: Đồng bộ tài liệu từ các file nguồn sự thật (source-of-truth) như script, schema, route và export.
+disable-model-invocation: true
 ---
 
 # Update Documentation

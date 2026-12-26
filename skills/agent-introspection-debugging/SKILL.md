@@ -3,6 +3,7 @@ name: agent-introspection-debugging
 description: Quy trình tự debug có cấu trúc cho các lỗi của AI agent, gồm capture, chẩn đoán, khôi phục có kiểm soát và báo cáo introspection. Dùng khi một lần chạy agent thất bại và cần chẩn đoán có thể tái hiện thay vì chỉ retry.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Agent Introspection Debugging

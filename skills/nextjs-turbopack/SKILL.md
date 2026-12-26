@@ -3,6 +3,7 @@ name: nextjs-turbopack
 description: Hướng dẫn Next.js 16+ và Turbopack — bundling tăng dần bằng Rust, file-system caching, dev startup và HMR nhanh hơn, đánh đổi giữa Turbopack và webpack, và việc đổi tên file middleware.ts thành proxy.ts. Dùng khi phát triển hoặc debug app Next.js 16+, chẩn đoán dev startup hoặc hot reload chậm, chọn giữa các bundler, hoặc review cách đặt tên file middleware/proxy.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Next.js và Turbopack

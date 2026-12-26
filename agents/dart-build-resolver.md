@@ -1,6 +1,6 @@
 ---
 name: dart-build-resolver
-description: Chuyên gia xử lý lỗi build, phân tích (analysis) và dependency của Dart/Flutter. Sửa lỗi `dart analyze`, lỗi biên dịch Flutter, xung đột dependency pub và vấn đề build_runner với thay đổi tối thiểu, chính xác như phẫu thuật. Dùng khi build Dart/Flutter thất bại.
+description: Sửa lỗi build Dart và Flutter. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

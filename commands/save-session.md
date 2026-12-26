@@ -1,5 +1,6 @@
 ---
 description: Lưu trạng thái session hiện tại vào một file có ngày trong ~/.claude/session-data/ để có thể tiếp tục công việc ở session sau với đầy đủ context.
+disable-model-invocation: true
 ---
 
 # Lệnh Save Session

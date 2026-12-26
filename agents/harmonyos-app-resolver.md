@@ -1,6 +1,6 @@
 ---
 name: harmonyos-app-resolver
-description: Chuyên gia phát triển ứng dụng HarmonyOS, chuyên về ArkTS và ArkUI. Review code về tuân thủ V2 state management, pattern định tuyến Navigation, cách dùng API và best practice hiệu năng. Dùng cho các dự án HarmonyOS/OpenHarmony.
+description: Phát triển và review ứng dụng HarmonyOS. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

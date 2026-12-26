@@ -1,6 +1,6 @@
 ---
 name: loop-operator
-description: Vận hành các vòng lặp agent tự động, theo dõi tiến độ và can thiệp an toàn khi vòng lặp bị kẹt.
+description: Vận hành vòng lặp agent tự động. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash, Edit
 model: sonnet
 color: orange

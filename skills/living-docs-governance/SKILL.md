@@ -3,6 +3,7 @@ name: living-docs-governance
 description: "Giữ tài liệu của dự án dài hạn không bị mục nát bằng cách gán cho các tài liệu hiện có các vai trò rõ ràng là constitution, map, status và history, rồi nối agent harness đang dùng tới các nguồn chuẩn đó. Dùng ở giai đoạn maintain khi tài liệu lệch khỏi code, agent mất context giữa các session, hoặc các thứ đã chủ ý xóa cứ bị tạo lại. Ưu tiên tận dụng cấu trúc docs hiện có của repo thay vì tạo thêm file ở root. 中文触发：文档治理、活文档、项目状态追踪、防文档漂移、项目地图、健康仪表盘、删除区、长期项目治理"
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Living Docs Governance

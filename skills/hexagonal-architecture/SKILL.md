@@ -3,6 +3,7 @@ name: hexagonal-architecture
 description: "Thiết kế, triển khai và refactor hệ thống Ports & Adapters với ranh giới domain rõ ràng, dependency inversion và điều phối use case dễ kiểm thử cho các service TypeScript, Java, Kotlin và Go. Dùng khi áp dụng hoặc refactor theo hướng Ports and Adapters, hoặc khi logic domain bị vướng víu với I/O."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Hexagonal Architecture

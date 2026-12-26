@@ -1,6 +1,7 @@
 ---
 description: "Tạo một PRD gọn, đặt vấn đề lên trước, và bàn giao cho /plan để lập kế hoạch triển khai."
 argument-hint: "[ý tưởng sản phẩm/tính năng] (để trống = bắt đầu bằng các câu hỏi)"
+disable-model-invocation: true
 ---
 
 # Lệnh PRD

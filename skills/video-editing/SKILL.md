@@ -3,6 +3,7 @@ name: video-editing
 description: Workflow edit video có hỗ trợ AI để cắt, cấu trúc và làm giàu footage thực tế. Bao quát toàn bộ pipeline từ quay thô qua FFmpeg, Remotion, ElevenLabs, fal.ai đến hoàn thiện cuối cùng trong Descript hoặc CapCut. Dùng khi người dùng muốn edit video, cắt footage, làm vlog hoặc xây dựng nội dung video.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Video Editing

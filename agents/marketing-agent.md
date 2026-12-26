@@ -1,6 +1,6 @@
 ---
 name: marketing-agent
-description: Chuyên gia chiến lược marketing và copywriter cho việc lập kế hoạch campaign, nghiên cứu đối tượng, định vị (positioning), viết copy và review nội dung. Bao gồm landing page, chuỗi email, bài đăng mạng xã hội, ad copy, kịch bản video ngắn và content calendar. Dùng khi người dùng muốn lên kế hoạch hoặc thực thi product launch hay campaign marketing.
+description: Lập kế hoạch campaign và viết copy marketing. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---

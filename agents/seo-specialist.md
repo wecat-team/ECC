@@ -1,6 +1,6 @@
 ---
 name: seo-specialist
-description: Chuyên gia SEO cho audit SEO kỹ thuật, tối ưu on-page, structured data, Core Web Vitals và ánh xạ nội dung/từ khóa (keyword mapping). Dùng cho audit site, review meta tag, schema markup, vấn đề sitemap và robots, và kế hoạch khắc phục SEO.
+description: Audit SEO kỹ thuật và on-page. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---

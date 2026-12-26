@@ -4,6 +4,7 @@ description: Workflow machine-learning engineering cho production về data cont
 license: MIT
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Machine Learning Engineering Workflow

@@ -3,6 +3,7 @@ name: coding-standards
 description: Các convention coding nền tảng dùng chung cho nhiều dự án về đặt tên, độ dễ đọc, tính bất biến (immutable) và review chất lượng code. Dùng các skill frontend hoặc backend chi tiết cho pattern đặc thù framework. Dùng khi review chất lượng code hoặc đặt tên mà không có skill đặc thù framework nào áp dụng.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Coding Standards & Best Practice

@@ -1,6 +1,6 @@
 ---
 name: harness-optimizer
-description: Cải thiện độ tin cậy và chi phí của cấu hình agent-harness cục bộ bằng cách chấm điểm dựa trên eval (pass@k/pass^k) rút ra từ skill eval-harness.
+description: Tinh chỉnh cấu hình agent harness dựa trên eval. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash, Edit
 model: sonnet
 color: cyan

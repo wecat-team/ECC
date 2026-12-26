@@ -1,6 +1,6 @@
 ---
 name: refactor-cleaner
-description: Chuyên gia dọn dẹp và hợp nhất dead code. Dùng CHỦ ĐỘNG để loại bỏ code không dùng, code trùng lặp và refactor. Chạy các công cụ phân tích (knip, depcheck, ts-prune) để xác định dead code và xóa an toàn.
+description: Chuyên gia dọn dẹp và hợp nhất dead code. Dùng để loại bỏ code không dùng, code trùng lặp và refactor. Chạy các công cụ phân tích (knip, depcheck, ts-prune) để xác định dead code và xóa an toàn.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 ---

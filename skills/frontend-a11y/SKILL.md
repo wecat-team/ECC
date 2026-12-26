@@ -3,6 +3,7 @@ name: frontend-a11y
 description: Pattern accessibility (a11y) cho React và Next.js — HTML ngữ nghĩa (semantic HTML), thuộc tính ARIA, gắn nhãn form, điều hướng bằng bàn phím, quản lý focus và hỗ trợ screen reader. Dùng khi xây dựng hoặc review form, modal, dropdown, tooltip hoặc tab, sửa phát hiện từ a11y lint hoặc code review, hoặc triển khai điều hướng bàn phím và quản lý focus.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Pattern Accessibility cho Frontend

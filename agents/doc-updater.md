@@ -1,6 +1,6 @@
 ---
 name: doc-updater
-description: Chuyên gia tài liệu và codemap. Dùng CHỦ ĐỘNG để cập nhật codemap và tài liệu. Tạo docs/CODEMAPS/*, cập nhật README và hướng dẫn. Hỗ trợ các lệnh /update-codemaps và /update-docs.
+description: Cập nhật codemap và tài liệu. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: haiku
 ---

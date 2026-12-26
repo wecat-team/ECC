@@ -1,6 +1,7 @@
 ---
 name: intent-driven-development
 description: "Biến các thay đổi sản phẩm và kỹ thuật mơ hồ hoặc có tác động lớn thành tiêu chí chấp nhận (acceptance criteria) có phạm vi rõ ràng, kiểm chứng được trước hoặc song song với triển khai. Dùng khi người dùng yêu cầu làm rõ một tính năng, định nghĩa acceptance criteria, giảm rủi ro cho thay đổi liên quan đến security/data/migration/integration, chuẩn bị yêu cầu triển khai cho agent khác, hoặc làm cho một yêu cầu phức tạp trở nên kiểm thử được. Không kích hoạt cho các chỉnh sửa tầm thường, sửa lỗi đơn giản, debug đang diễn ra, code review, hoặc yêu cầu triển khai mà điều kiện chấp nhận đã rõ ràng, trừ khi người dùng gọi skill này một cách tường minh."
+disable-model-invocation: true
 ---
 
 # Intent-Driven Development

@@ -3,6 +3,7 @@ name: x-api
 description: Tích hợp X/Twitter API để đăng tweet, thread, đọc timeline, tìm kiếm và analytics. Bao quát các pattern xác thực OAuth, rate limit và đăng nội dung theo kiểu native của nền tảng. Dùng khi người dùng muốn tương tác với X bằng lập trình.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # X API

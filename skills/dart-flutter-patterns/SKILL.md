@@ -3,6 +3,7 @@ name: dart-flutter-patterns
 description: "Các pattern Dart và Flutter sẵn sàng cho production, bao gồm null safety, state bất biến (immutable) với Freezed, async composition, kiến trúc widget, quản lý state (BLoC, Riverpod, Provider), điều hướng GoRouter với auth guard, networking với Dio, xử lý lỗi và testing. Dùng khi viết hoặc review code Dart và Flutter — state, widget, điều hướng, networking hoặc kiến trúc."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern Dart/Flutter

@@ -3,6 +3,7 @@ name: blueprint
 description: "Biến một mục tiêu một dòng thành kế hoạch xây dựng từng bước cho các dự án kỹ thuật nhiều phiên, nhiều agent: các bước cỡ một PR kèm context brief tự chứa, đồ thị dependency có phát hiện bước song song, cổng review đối kháng và giao thức chỉnh sửa kế hoạch. Dùng khi lập kế hoạch cho một tính năng lớn, refactor hoặc roadmap trải dài nhiều PR hoặc nhiều phiên; không dùng cho tác vụ một PR hoặc khi người dùng nói \"just do it\"."
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Blueprint — Construction Plan Generator

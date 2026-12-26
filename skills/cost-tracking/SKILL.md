@@ -3,6 +3,7 @@ name: cost-tracking
 description: Theo dõi và báo cáo mức dùng token, chi tiêu và ngân sách của Claude Code từ log metrics cost-tracker local của ECC. Dùng khi người dùng hỏi về chi phí, chi tiêu, mức sử dụng, token, ngân sách hoặc phân tích chi phí theo model, phiên hoặc ngày.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Cost Tracking

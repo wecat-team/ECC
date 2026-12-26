@@ -3,6 +3,7 @@ name: plankton-code-quality
 description: "Thực thi chất lượng code tại thời điểm ghi bằng Plankton — tự động format, lint và sửa lỗi nhờ Claude trên mỗi lần sửa file qua hook. Dùng khi thiết lập hook format, lint hoặc auto-fix tại thời điểm ghi cho các lần sửa file."
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Skill Plankton Code Quality

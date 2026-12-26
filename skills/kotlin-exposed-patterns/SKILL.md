@@ -3,6 +3,7 @@ name: kotlin-exposed-patterns
 description: "Các pattern JetBrains Exposed ORM bao gồm DSL query, DAO pattern, transaction, connection pooling HikariCP, migration Flyway và repository pattern. Dùng khi làm việc với Exposed ORM — DSL hoặc DAO query, transaction, pooling hoặc migration."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các pattern Kotlin Exposed

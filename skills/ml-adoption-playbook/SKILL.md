@@ -2,6 +2,7 @@
 name: ml-adoption-playbook
 description: Phương pháp end-to-end giúp AI agent và kỹ sư phần mềm đưa thuật toán machine learning vào các codebase hiện có chưa dùng ML. Bao gồm định hình bài toán, mức độ sẵn sàng của dữ liệu, tách rời kiến trúc (decoupling) và tích hợp model baseline. Dùng khi thêm năng lực machine learning vào một codebase chưa có, từ định hình bài toán cho đến model baseline.
 origin: ECC
+disable-model-invocation: true
 ---
 
 # ML Adoption Playbook

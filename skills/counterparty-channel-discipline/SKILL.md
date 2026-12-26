@@ -1,6 +1,7 @@
 ---
 name: counterparty-channel-discipline
 description: Prompt nghiêm ngặt theo từng kênh, chặn theo mention, quan sát im lặng và chính sách tự chủ giao tiếp cho các agent ở trong kênh chung với đối tác bên ngoài. Dùng khi một agent tham gia group chat, kênh chung hoặc DM nơi người ngoài đọc được mọi tin nhắn và bạn cần nó chỉ lên tiếng khi được gọi, không bao giờ làm lộ context nội bộ, và chuyển nội dung rủi ro sang chế độ chỉ soạn nháp chờ duyệt.
+disable-model-invocation: true
 ---
 
 # Counterparty Channel Discipline

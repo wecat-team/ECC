@@ -3,6 +3,7 @@ name: kotlin-coroutines-flows
 description: "Các pattern Kotlin Coroutines và Flow cho Android và KMP — structured concurrency, toán tử Flow, StateFlow, xử lý lỗi và testing. Dùng khi viết code coroutine hoặc Flow trên Android hoặc KMP, hoặc khi debug cancellation và concurrency."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Kotlin Coroutines & Flows

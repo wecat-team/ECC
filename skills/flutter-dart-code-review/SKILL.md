@@ -3,6 +3,7 @@ name: flutter-dart-code-review
 description: Checklist code review Flutter/Dart không phụ thuộc thư viện, bao gồm best practice cho widget, pattern state management (BLoC, Riverpod, Provider, GetX, MobX, Signals), idiom Dart, hiệu năng, accessibility, bảo mật và clean architecture. Dùng khi review code Flutter hoặc Dart, bất kể project dùng thư viện state management nào.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Best Practice Code Review Flutter/Dart

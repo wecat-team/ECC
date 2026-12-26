@@ -3,6 +3,7 @@ name: scientific-pkg-gget
 description: Workflow gget CLI và Python cho query nhanh cơ sở dữ liệu gen, tra cứu trình tự, tìm kiếm kiểu BLAST, kiểm tra enrichment và log bằng chứng tin sinh học có thể tái lập. Dùng khi tác vụ cần tra cứu tin sinh học nhanh trên các cơ sở dữ liệu tham chiếu gen bằng gget CLI hoặc package Python.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # gget

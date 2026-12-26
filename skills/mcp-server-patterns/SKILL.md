@@ -3,6 +3,7 @@ name: mcp-server-patterns
 description: Xây dựng MCP server bằng Node/TypeScript SDK — tool, resource, prompt, validation bằng Zod, stdio so với Streamable HTTP. Dùng Context7 hoặc tài liệu MCP chính thức để biết API mới nhất. Dùng khi xây dựng hoặc debug một MCP server — tool, resource, prompt, validation hoặc lựa chọn transport.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # MCP Server Patterns

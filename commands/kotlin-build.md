@@ -1,5 +1,6 @@
 ---
 description: Sửa từng bước các lỗi build Kotlin/Gradle, warning của compiler và vấn đề dependency. Gọi agent kotlin-build-resolver để sửa tối thiểu, chính xác.
+disable-model-invocation: true
 ---
 
 # Kotlin Build và Fix

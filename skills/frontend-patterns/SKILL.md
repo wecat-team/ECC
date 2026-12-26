@@ -3,6 +3,7 @@ name: frontend-patterns
 description: Pattern phát triển frontend cho React, Next.js, state management, tối ưu hiệu năng và best practice cho UI. Dùng khi xây dựng hoặc review component React hoặc Next.js, state hoặc hiệu năng render.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern phát triển Frontend

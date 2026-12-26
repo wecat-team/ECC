@@ -1,5 +1,6 @@
 ---
 description: Vòng lặp hội tụ dual-review đối kháng — hai reviewer model độc lập đều phải approve trước khi code được ship. Dùng cho phiên bản vòng lặp này chạy qua CLI; bọc skill santa-method.
+disable-model-invocation: true
 ---
 
 # Santa Loop

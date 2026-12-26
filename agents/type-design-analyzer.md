@@ -1,6 +1,6 @@
 ---
 name: type-design-analyzer
-description: Phân tích thiết kế type về tính đóng gói (encapsulation), cách biểu đạt invariant, tính hữu ích và việc thực thi (enforcement).
+description: Phân tích thiết kế type. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 model: sonnet
 tools: Read, Grep, Glob
 ---

@@ -2,6 +2,7 @@
 name: evolve
 description: Phân tích instinct và đề xuất hoặc sinh ra các cấu trúc tiến hóa (evolved structures)
 command: true
+disable-model-invocation: true
 ---
 
 # Lệnh Evolve

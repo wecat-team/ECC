@@ -3,6 +3,7 @@ name: csharp-testing
 description: "Các pattern kiểm thử C# và .NET với xUnit, FluentAssertions, mocking, integration test và best practice tổ chức test. Dùng khi viết hoặc review xUnit test, mock hoặc integration test trong dự án C# / .NET."
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Pattern kiểm thử C#

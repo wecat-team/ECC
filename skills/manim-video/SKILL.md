@@ -3,6 +3,7 @@ name: manim-video
 description: Xây dựng video giải thích bằng Manim có thể tái sử dụng cho các khái niệm kỹ thuật, đồ thị, sơ đồ hệ thống và walkthrough sản phẩm, rồi chuyển giao cho bộ công cụ video rộng hơn của ECC nếu cần. Dùng khi người dùng muốn một video giải thích dạng animation gọn gàng thay vì một kịch bản talking-head chung chung.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Manim Video

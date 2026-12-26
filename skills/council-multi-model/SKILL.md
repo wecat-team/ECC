@@ -3,6 +3,7 @@ name: council-multi-model
 description: Thêm một critique Codex bên ngoài tùy chọn sau khi council hiện có đã tạo ra bản nháp quyết định. Dùng khi một quyết định mơ hồ, hệ quả cao sẽ được lợi từ nỗ lực của một lần gọi model riêng nhằm bẻ gãy bản tổng hợp. Yêu cầu sự đồng ý rõ ràng trước khi gửi bản nháp gọn và phần bất đồng tới OpenAI, ghi nhãn trung thực các review cùng nhà cung cấp, và đánh dấu review là vắng mặt khi adapter không khả dụng.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Council - Review bên ngoài

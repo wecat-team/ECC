@@ -3,6 +3,7 @@ name: perl-security
 description: Bảo mật Perl toàn diện gồm taint mode, validate đầu vào, thực thi process an toàn, query tham số hóa với DBI, bảo mật web (XSS/SQLi/CSRF) và các chính sách bảo mật perlcritic. Dùng khi review việc xử lý đầu vào, thực thi process, query DBI hoặc code hướng web trong Perl.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Perl Security Patterns

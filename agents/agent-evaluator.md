@@ -1,6 +1,6 @@
 ---
 name: agent-evaluator
-description: Đánh giá đầu ra của agent theo rubric chất lượng 5 trục (accuracy, completeness, clarity, actionability, conciseness). Dùng sau bất kỳ tác vụ không tầm thường nào khi người dùng muốn đánh giá chất lượng, hoặc khi skill agent-self-evaluation đang hoạt động. Tạo scorecard có cấu trúc kèm bằng chứng và gợi ý cải thiện.
+description: Chấm điểm đầu ra của agent theo rubric 5 trục. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

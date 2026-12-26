@@ -1,6 +1,7 @@
 ---
 description: "Tạo một GitHub PR từ branch hiện tại có các commit chưa push — tìm template, phân tích thay đổi, push"
 argument-hint: "[base-branch] (mặc định: main)"
+disable-model-invocation: true
 ---
 
 # Tạo Pull Request

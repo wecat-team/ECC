@@ -1,5 +1,6 @@
 ---
 description: Code review React/JSX toàn diện về tính đúng đắn của hook, hiệu năng render, ranh giới server/client component, accessibility và bảo mật đặc thù React. Gọi agent react-reviewer (và typescript-reviewer song song với các thay đổi TSX/JSX).
+disable-model-invocation: true
 ---
 
 # React Code Review

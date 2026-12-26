@@ -4,6 +4,7 @@ description: Hướng dẫn chuyên sâu để phát triển với Java framewor
 metadata:
   origin: ECC
   upstream: tinystruct==1.7.34
+disable-model-invocation: true
 ---
 
 # Pattern phát triển với tinystruct

@@ -3,6 +3,7 @@ name: mybatis-patterns
 description: Các pattern MyBatis và MyBatis-Spring cho thiết kế mapper, SQL bằng XML và annotation, result mapping, an toàn dynamic SQL, transaction, batching, pagination và hiệu năng truy vấn. Dùng khi xây dựng hoặc review code persistence Java với MyBatis, Spring Boot, MyBatis-Spring, hoặc các ứng dụng legacy dựa trên MyBatis.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # MyBatis Patterns

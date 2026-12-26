@@ -1,6 +1,7 @@
 ---
 description: Tạo kế hoạch triển khai tính năng toàn diện với phân tích codebase và trích xuất pattern
 argument-hint: <mô tả tính năng | path/to/prd.md>
+disable-model-invocation: true
 ---
 
 > Phỏng theo PRPs-agentic-eng của Wirasm. Thuộc chuỗi workflow PRP.

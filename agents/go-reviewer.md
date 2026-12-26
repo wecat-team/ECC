@@ -1,6 +1,6 @@
 ---
 name: go-reviewer
-description: Chuyên gia code review Go, chuyên về Go idiomatic, concurrency pattern, xử lý lỗi và hiệu năng. Dùng cho mọi thay đổi code Go. PHẢI ĐƯỢC DÙNG cho các dự án Go.
+description: Review code Go. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

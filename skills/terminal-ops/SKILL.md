@@ -3,6 +3,7 @@ name: terminal-ops
 description: Workflow thực thi trên repo ưu tiên bằng chứng cho ECC. Dùng khi người dùng muốn chạy một lệnh, kiểm tra repo, debug lỗi CI hoặc push một bản sửa nhỏ kèm bằng chứng chính xác về những gì đã được thực thi và xác minh.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Terminal Ops

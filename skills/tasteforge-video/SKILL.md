@@ -3,6 +3,7 @@ name: tasteforge-video
 description: Dùng cho việc khám phá image, video và 3D asset đa phương thức dựa trên file; phỏng vấn về taste; workflow distill hoặc apply; validation style pack; export EDL/FCPXML có thể chỉnh sửa; audit nguồn gốc (provenance); và lập kế hoạch offline phải fail closed trước khi gọi provider để sinh.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # TasteForge Video

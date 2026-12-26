@@ -1,6 +1,7 @@
 ---
 description: Mở một plan hoặc artifact HTML trong Plan Canvas trên trình duyệt để review kiểu annotate-and-approve. Đây là điểm vào slash command mỏng bên trên skill plan-canvas, skill này bao quát toàn bộ workflow và quy tắc.
 argument-hint: "[path/to/artifact.plan.md | path/to/artifact.html]"
+disable-model-invocation: true
 ---
 
 # Lệnh Plan Canvas

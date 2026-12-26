@@ -1,6 +1,6 @@
 ---
 name: ruby-reviewer
-description: Chuyên gia code review Ruby và Rails, chuyên về Ruby idiomatic, an toàn truy vấn Active Record, các mặc định bảo mật của Rails và chất lượng RSpec/Minitest. Dùng cho mọi thay đổi code Ruby. PHẢI được dùng cho các dự án Ruby và Rails.
+description: Review code Ruby và Rails. Chỉ dùng khi một lệnh ECC hoặc người dùng nêu tên agent này.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

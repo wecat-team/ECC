@@ -3,6 +3,7 @@ name: ecc-tools-cost-audit
 description: Workflow audit mức tiêu hao (burn) và billing của ECC Tools theo hướng bằng chứng trước tiên. Dùng khi điều tra việc tạo PR mất kiểm soát, vượt quota, rò rỉ sang model premium, job trùng lặp hoặc chi phí GitHub App tăng đột biến trong repo ECC Tools.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # ECC Tools Cost Audit

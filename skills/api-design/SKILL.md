@@ -3,6 +3,7 @@ name: api-design
 description: Các pattern thiết kế REST API gồm đặt tên resource, status code, pagination, filtering, error response, versioning và rate limiting cho API production. Dùng khi thiết kế hoặc review REST endpoint, tên resource, status code, pagination hoặc versioning.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Các Pattern thiết kế API

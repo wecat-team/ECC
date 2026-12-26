@@ -3,6 +3,7 @@ name: orch-add-feature
 description: Điều phối việc xây dựng một tính năng hoàn toàn mới từ đầu đến cuối — nghiên cứu, lập kế hoạch, triển khai TDD, review và commit có cổng kiểm soát — bằng cách ủy quyền từng giai đoạn cho agent ECC tương ứng. Dùng khi thêm một năng lực chưa tồn tại.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # orch-add-feature

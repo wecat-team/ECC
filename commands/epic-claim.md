@@ -1,5 +1,6 @@
 ---
 description: Nhận (claim) một epic issue, đóng dấu trạng thái điều phối và đồng bộ quyền sở hữu cục bộ.
+disable-model-invocation: true
 ---
 
 # /epic-claim

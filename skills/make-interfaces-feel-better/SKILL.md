@@ -3,6 +3,7 @@ name: make-interfaces-feel-better
 description: Áp dụng các chi tiết design-engineering cụ thể giúp giao diện trông trau chuốt. Dùng khi review hoặc cải thiện UI spacing, typography, border, shadow, motion, hit area, icon, text wrapping và các trạng thái tương tác.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Make Interfaces Feel Better

@@ -3,6 +3,7 @@ name: uncloud
 description: Dùng khi quản lý một cluster Uncloud — deploy service, cấu hình Caddy ingress, thêm static proxy route cho các thiết bị ngoài cluster, publish port, scale, xem log, hoặc quản lý machine và volume bằng CLI `uc`.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Uncloud Cluster Management

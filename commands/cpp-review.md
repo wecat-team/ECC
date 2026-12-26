@@ -1,5 +1,6 @@
 ---
 description: Code review C++ toàn diện về an toàn bộ nhớ, idiom C++ hiện đại, đồng thời (concurrency) và bảo mật. Gọi agent cpp-reviewer.
+disable-model-invocation: true
 ---
 
 # Code Review C++

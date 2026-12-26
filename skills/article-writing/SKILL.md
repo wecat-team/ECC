@@ -3,6 +3,7 @@ name: article-writing
 description: Viết bài báo, hướng dẫn, blog post, tutorial, số newsletter và các nội dung dài khác với giọng văn riêng biệt rút ra từ ví dụ được cung cấp hoặc hướng dẫn thương hiệu. Dùng khi người dùng muốn nội dung viết trau chuốt dài hơn một đoạn văn, đặc biệt khi tính nhất quán của giọng văn, cấu trúc và độ tin cậy là quan trọng.
 metadata:
   origin: ECC
+disable-model-invocation: true
 ---
 
 # Article Writing

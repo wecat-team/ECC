@@ -3,6 +3,7 @@ name: homelab-vlan-segmentation
 description: Phân đoạn mạng gia đình thành các VLAN cho lưu lượng IoT, guest, trusted và server bằng UniFi, pfSense/OPNsense và MikroTik — bao gồm cấu hình trunk trên switch, firewall rule và ánh xạ SSID không dây. Dùng khi tách mạng gia đình thành các VLAN IoT, guest, trusted và server trên UniFi, pfSense/OPNsense hoặc MikroTik.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Homelab VLAN Segmentation

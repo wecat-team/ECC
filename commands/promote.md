@@ -2,6 +2,7 @@
 name: promote
 description: Nâng cấp các instinct phạm vi project lên phạm vi global
 command: true
+disable-model-invocation: true
 ---
 
 # Lệnh Promote

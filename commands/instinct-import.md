@@ -2,6 +2,7 @@
 name: instinct-import
 description: Import các instinct từ file hoặc URL vào phạm vi project/global
 command: true
+disable-model-invocation: true
 ---
 
 # Lệnh Instinct Import

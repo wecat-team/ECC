@@ -1,5 +1,6 @@
 ---
 description: Quét các epic issue đang bị chặn và mở lại bất kỳ epic nào có dependency đã đóng.
+disable-model-invocation: true
 ---
 
 # /epic-unblock

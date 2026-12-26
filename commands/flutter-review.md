@@ -1,5 +1,6 @@
 ---
 description: Review code Flutter/Dart về pattern idiomatic, best practice cho widget, quản lý state, hiệu năng, accessibility và bảo mật. Gọi agent flutter-reviewer.
+disable-model-invocation: true
 ---
 
 # Flutter Code Review

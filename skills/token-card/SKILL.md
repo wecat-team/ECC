@@ -3,6 +3,7 @@ name: token-card
 description: Render một thẻ thống kê mức dùng token từ log phiên cục bộ của Claude Code, Codex, Gemini CLI và OpenCode, rồi commit nó vào repository dưới dạng file. Dùng khi ai đó muốn có số liệu sử dụng hiện tại trong README, hoặc yêu cầu một thẻ có thể chia sẻ về hoạt động của coding agent.
 metadata:
   origin: community
+disable-model-invocation: true
 ---
 
 # Token Card

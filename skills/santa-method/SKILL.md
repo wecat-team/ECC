@@ -3,6 +3,7 @@ name: santa-method
 description: "Xác minh đối kháng (adversarial verification) đa agent: hai reviewer độc lập dùng cùng một rubric phải cùng pass thì đầu ra mới được phát hành, kèm vòng lặp hội tụ sửa-và-review-lại và giới hạn chuyển lên người xử lý (human escalation). Dùng để chặn cổng (gating) khi publish, deploy production, nội dung nhạy cảm về compliance hoặc thương hiệu, hay các tuyên bố dễ bị hallucination trước khi phát hành."
 metadata:
   origin: "Ronald Skelton - Founder, RapportScore.ai"
+disable-model-invocation: true
 ---
 
 # Santa Method
